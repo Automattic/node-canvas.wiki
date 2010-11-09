@@ -1,0 +1,28 @@
+
+There are several methods to install cairo on OSX, including mac ports, homebrew, and building from source. We will be installing from source, because this is what I prefer to do, as package managers are often out of date.
+
+## Installing Pixman
+
+The first thing we need to do is install pixman, the pixel manipulation dependency of cairo.
+
+    $ curl http://www.cairographics.org/releases/pixman-0.20.0.tar.gz -o pixman.tar.gz
+    $ tar -zxf pixman.tar.gz && cd pixman-0.20.0/
+    $ ./configure --prefix=/usr/local --disable-dependency-tracking
+    $ make install
+
+## Installing Cairo
+
+Now we can install cairo itself in a similar manor:
+
+    $ curl http://cairographics.org/releases/cairo-1.10.0.tar.gz -o cairo.tar.gz
+    $ tar -zxf cairo.tar.gz && cd cairo-1.10.0
+    $ ./configure --prefix=/usr/local --disable-dependency-tracking
+    $ make install 
+
+## Installing node-canvas
+
+    $ npm install canvas
+
+or from source:
+
+    $ node-waf configure build
