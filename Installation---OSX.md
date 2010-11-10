@@ -1,5 +1,12 @@
-
 There are several methods to install cairo on OSX, including mac ports, homebrew, and building from source. We will be installing from source, because this is what I prefer to do, as package managers are often out of date.
+
+## pkg-config
+
+Check for pkg-config via `$ which pkg-config`, if not found you will want to install it:
+
+    $ curl http://pkgconfig.freedesktop.org/releases/pkg-config-0.23.tar.gz -o pkgconfig.tgz
+    $ tar -zxf pkgconfig.tgz && cd pkg-config-0.23
+    $ ./configure && make install
 
 ## Installing Pixman
 
