@@ -20,7 +20,7 @@ When you have npm up and running you may install the node-gyp build system by gi
 
     npm install -g node-gyp
 
-You should now be able to type node-gyp in your command prompt and have a node-gyp's help screen displayed.
+You should now be able to type node-gyp in your command prompt and have node-gyp's help screen displayed.
 
 ## Build instructions
 
