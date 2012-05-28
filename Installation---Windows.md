@@ -8,7 +8,7 @@ You will need cairo library which is bundled in GTK [1]. Go to http://www.gtk.or
 
 ## Installing node-gyp
 
-In order to install node-gyp you will need node package manager (npm). To check if you have it installed simply type npm in a console and let the os find it for you. If you don't have it, then start a new command prompt in the <NODE_ROOT>\deps\npm folder and install it by posting the following command:
+In order to install node-gyp you will need node package manager (npm). To check if you have it installed simply type npm in a console and let the os find it for you. If you don't have it, then start a new command prompt in the NODE_LOCATION\deps\npm folder and install it by posting the following command:
 
     node cli.js install npm -gf
 
