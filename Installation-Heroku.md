@@ -1,13 +1,17 @@
-Unfortunately, node-canvas doesn't work out of the box on Heroku because it needs Cairo to be present in order to build. Cairo isn't installed on Heroku dynos by default.
+For the general set-up of a node.js app on Heroku's platform, see [Heroku's Devcenter article on getting started](https://devcenter.heroku.com/articles/nodejs).
 
-You have two options for deploying a node app that uses node-canvas to Heroku:
+Unfortunately, `node-canvas` doesn't work out of the box on Heroku because it needs the Cairo graphics library to be present in order to build. Cairo isn't installed on Heroku dynos by default.
+
+You have two main options for deploying a node app that uses node-canvas to Heroku:
 
  * Use a custom buildpack for Heroku that installs Cairo for you
  * Use a fork of node-canvas that bundles pre-compiled libraries
 
+With some fussing it is also possible to add Cairo binaries to your app's repository directly, but that isn't recommended.
+
 ## Using a custom build pack
 
-The @bloomtime organization has a custom buildpack for node.js on Heroku with a [cairo branch](https://github.com/bloomtime/heroku-buildpack-nodejs/tree/cairo) that imports Cairo for you before running `npm install`. The Cairo build was produced with Vulcan following [this tutorial](http://ryandaigle.com/a/using-vulcan-to-build-binary-dependencies-on-heroku) and added to the buildpack as [described in the Heroku Devcenter](https://devcenter.heroku.com/articles/buildpack-binaries).
+The @bloomtime organization has a custom buildpack for node.js on Heroku with a [cairo branch](https://github.com/bloomtime/heroku-buildpack-nodejs/tree/cairo) that imports Cairo for you before running `npm install`. The Cairo build was produced with Heroku's Vulcan build tool following [this tutorial](http://ryandaigle.com/a/using-vulcan-to-build-binary-dependencies-on-heroku) and added to the buildpack as [described in the Heroku Devcenter](https://devcenter.heroku.com/articles/buildpack-binaries).
 
 To use it, run `heroku config:add BUILDPACK_URL=git://github.com/bloomtime/heroku-buildpack-nodejs.git#cairo` and then simply add `node-canvas` to your `package.json` and deploy as normal:
 
