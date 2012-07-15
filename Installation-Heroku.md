@@ -25,7 +25,7 @@ At the time of writing this buildpack is identical to the official Heroku node.j
 
 ## Using a fork of node-canvas
 
-Github user @elspoono has for here: https://github.com/elspoono/node-canvas-heroku 
+Github user @elspoono has [a fork of node-canvas that has been adapted for Heroku](https://github.com/elspoono/node-canvas-heroku).
 
 It is slightly out of date at the time of writing but it works well enough. You need to reference this from your `package.json` file using the git URL because it's not published to npm. If you're developing locally you'll want to install the official version of canvas first. You can have the best of both worlds by putting the equivalent version of the original canvas lib in your `devDependencies`, which Heroku won't install:
 
