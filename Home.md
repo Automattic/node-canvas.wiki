@@ -1,12 +1,12 @@
 Welcome to the node-canvas wiki!
 
-# Desktop
+## Desktop
 
 * [[Installation - OSX]]
 * [[Installation - Ubuntu]]
 * [[Installation - Windows]]
 
-# Cloud
+## Cloud
 
 * [[Installation - Amazon-Linux-AMI-(EC2)]]
 * [[Installation - no.de]]
