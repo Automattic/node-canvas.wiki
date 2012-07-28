@@ -34,4 +34,4 @@ Now we can install cairo itself in a similar manor:
 
 or from source:
 
-    $ node-gyp rebuild
+    $ node-waf configure build
