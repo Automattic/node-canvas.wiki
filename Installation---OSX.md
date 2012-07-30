@@ -21,7 +21,7 @@ The first thing we need to do is install pixman, the pixel manipulation dependen
 
 ## Installing Cairo
 
-Now we can install cairo itself in a similar manor:
+Now we can install cairo itself in a similar manner:
 
     $ curl http://cairographics.org/releases/cairo-1.10.0.tar.gz -o cairo.tar.gz
     $ tar -zxf cairo.tar.gz && cd cairo-1.10.0
