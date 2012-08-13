@@ -19,9 +19,9 @@ Installing node-canvas on Ubuntu (and other Debian-based distributions) is easy!
     $ sudo make install
     $ cd ..
 
-## Installing Cairo
+## Installing dependencies
 
-    $ sudo apt-get install libcairo2-dev libjpeg8-dev libpango1.0-dev
+    $ sudo apt-get install libcairo2-dev libjpeg8-dev libpango1.0-dev libgif-dev
 
 Important: ``libjpeg8-dev`` is required rather than just ``libjpeg-dev``
 
