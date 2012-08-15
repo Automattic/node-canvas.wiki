@@ -28,3 +28,4 @@ In the root of the node-canvas module you may use node-gyp to build the native m
 
     node-gyp configure build
 
+***__*
