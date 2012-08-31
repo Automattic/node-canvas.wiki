@@ -26,7 +26,9 @@ Now we can install cairo itself in a similar manner:
     $ curl http://cairographics.org/releases/cairo-1.10.0.tar.gz -o cairo.tar.gz
     $ tar -zxf cairo.tar.gz && cd cairo-1.10.0
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
-    $ make install 
+    $ make install
+
+Note; if [libpng](http://www.libpng.org/pub/png/libpng.html) fails try [installing this binary](http://ethan.tira-thompson.com/Mac_OS_X_Ports.html)
 
 ## Installing node-canvas
 
