@@ -1,8 +1,18 @@
 The following instructions target the 32bit platform since by the time this is written, node x64 is unstable. compiling the x64 version should be as easy as downloading the x64 files instead.
 
+## Dependencies
+Building the module requires a few dependencies:
+1.A global installation of node-gyp
+2.Python 2.7 for Windows
+3.Microsoft Visual C++ 2010 (“Express” is free) 
+
 ## Installing Python for Windows
 
-Python is necessary for building the cairo lib. Go to http://www.python.org/getit/ and download the last version, "Python 2.7.3 Windows Installer" (Windows binary -- does not include source), install it.
+Python is necessary for building the modules. Go to http://www.python.org/getit/ and download the latest version, currently "Python 2.7.3 Windows Installer" (Windows binary -- does not include source), install it. Add Python directory (e.g "C:\Program Files\Python") to the PATH environment variale in Windows.
+
+## Installing Microsoft Visual C++ 2010 Express
+
+We will need the MSBuild system(which is built in VC++ 2010 Express) to build cairo lib to native code. Get VC++2010 Express from http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express and install it. 
 
 ## Installing cairo library
 
