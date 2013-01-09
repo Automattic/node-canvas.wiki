@@ -37,3 +37,19 @@ Note; if [libpng](http://www.libpng.org/pub/png/libpng.html) fails try [installi
 or from source:
 
     $ node-gyp rebuild
+
+## Having trouble with GIFs?
+
+If you're seeing either:
+
+    Error: error while reading from input stream
+
+or
+
+    Error: Image given has not completed loaded
+
+on OS X then you're probably missing giflib. Install it with homebrew via:
+    
+    brew install giflib
+
+Then recompile node-canvas.
