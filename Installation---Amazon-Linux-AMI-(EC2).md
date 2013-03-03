@@ -11,28 +11,28 @@ Set up some env vars (add to ~/.bashrc):
 
 Get & build various source packages in order:  
 
-libpng
+### libpng
     $ curl ftp://ftp.simplesystems.org/pub/libpng/png/src/libpng15/libpng-1.5.14.tar.gz -o libpng.tar.gz  
     $ tar -zxf libpng.tar.gz && cd libpng-1.5.14.tar.gz
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install  
 
-pixman
+### pixman
     $ curl http://www.cairographics.org/releases/pixman-0.28.2.tar.gz -o pixman.tar.gz  
     $ tar -zxf pixman.tar.gz && cd pixman-0.28.2/  
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install  
 
-freetype
+### freetype
     $ curl http://download.savannah.gnu.org/releases/freetype/freetype-2.4.11.tar.gz -o freetype.tar.gz  
     $ tar -zxf freetype.tar.gz && cd freetype-2.4.11/  
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install 
 
-cairo
+### cairo
     $ curl http://cairographics.org/releases/cairo-1.12.14.tar.xz -o cairo.tar.xz  
     $ tar -xJf cairo.tar.xz && cd cairo-1.12.14/  
     $ ./configure --disable-dependency-tracking --without-x --prefix=/usr/local 
