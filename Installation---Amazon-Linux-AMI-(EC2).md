@@ -13,10 +13,17 @@ Get & build various source packages in order:
 
 ### libpng
     $ curl ftp://ftp.simplesystems.org/pub/libpng/png/src/libpng15/libpng-1.5.14.tar.gz -o libpng.tar.gz  
-    $ tar -zxf libpng.tar.gz && cd libpng-1.5.14.tar.gz
+    $ tar -zxf libpng.tar.gz && cd libpng-1.5.14/
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install  
+
+### jpeg
+    $ curl http://www.ijg.org/files/jpegsrc.v8d.tar.gz -o jpegsrc.tar.gz
+    $ tar -zxf jpegsrc.tar.gz && cd jpegsrc.v8d/
+    $ ./configure --disable-dependency-tracking --prefix=/usr/local  
+    $ make
+    $ sudo make install
 
 ### pixman
     $ curl http://www.cairographics.org/releases/pixman-0.28.2.tar.gz -o pixman.tar.gz  
