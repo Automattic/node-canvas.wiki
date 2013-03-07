@@ -20,7 +20,7 @@ Get & build various source packages in order:
 
 ### jpeg
     $ curl http://www.ijg.org/files/jpegsrc.v8d.tar.gz -o jpegsrc.tar.gz
-    $ tar -zxf jpegsrc.tar.gz && cd jpegsrc.v8d/
+    $ tar -zxf jpegsrc.tar.gz && cd jpeg-8d/
     $ ./configure --disable-dependency-tracking --prefix=/usr/local  
     $ make
     $ sudo make install
