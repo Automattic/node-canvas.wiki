@@ -30,7 +30,7 @@ Now we can install cairo itself in a similar manner:
 
 Note; if [libpng](http://www.libpng.org/pub/png/libpng.html) fails try [installing this binary](http://ethan.tira-thompson.com/Mac_OS_X_Ports.html)
 
-if you got error "error: mandatory image surface backend feature could not be enabled", following command can resolve it.
+if you got error "error: mandatory image surface backend feature could not be enabled", or "Package cairo was not found in the pkg-config search path.", following command can resolve it.
 
     $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
