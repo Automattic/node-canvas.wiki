@@ -34,6 +34,10 @@ if you got error "error: mandatory image surface backend feature could not be en
 
     $ export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
+If you see "Package 'xcb-shm', required by 'cairo', not found", you probably installed Cairo with homebrew and need to do this:
+
+    $ export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/opt/X11/lib/pkgconfig
+
 ## Installing node-canvas
 
     $ npm install canvas
