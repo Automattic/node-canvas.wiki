@@ -40,4 +40,4 @@ It is slightly out of date at the time of writing but it works well enough. You 
 
 ## Possible issues
 
-If something doesn't work, file an issue with the respective projects [bloomtime/heroku-buildpack-nodejs](https://github.com/bloomtime/heroku-buildpack-nodejs) or [node-canvas-heroku](https://github.com/elspoono/node-canvas-heroku/issues)).
+If something doesn't work, file an issue with the respective projects [mojodna/heroku-buildpack-nodejs](https://github.com/mojodna/heroku-buildpack-nodejs) or [node-canvas-heroku](https://github.com/elspoono/node-canvas-heroku/issues)).
