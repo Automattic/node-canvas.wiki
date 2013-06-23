@@ -4,6 +4,7 @@ Welcome to the node-canvas wiki!
 
 * [[Installation - OSX]]
 * [[Installation - Ubuntu]]
+* [[Installation - Fedora]]
 * [[Installation - Windows]]
 
 ## Cloud
