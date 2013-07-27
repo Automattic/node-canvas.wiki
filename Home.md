@@ -10,5 +10,5 @@ Welcome to the node-canvas wiki!
 ## Cloud
 
 * [[Installation - Amazon-Linux-AMI-(EC2)]]
-* [[Installation - no.de]]
+* [[Installation - Installation-Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
 * [[Installation heroku]]
