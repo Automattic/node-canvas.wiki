@@ -14,8 +14,8 @@ Check for pkg-config via `$ which pkg-config`, if not found you will want to ins
 
 The first thing we need to do is install pixman, the pixel manipulation dependency of cairo.
 
-    $ curl http://www.cairographics.org/releases/pixman-0.20.0.tar.gz -o pixman.tar.gz
-    $ tar -zxf pixman.tar.gz && cd pixman-0.20.0/
+    $ curl http://www.cairographics.org/releases/pixman-0.22.0.tar.gz -o pixman.tar.gz
+    $ tar -zxf pixman.tar.gz && cd pixman-0.22.0/
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
 
