@@ -12,8 +12,8 @@ Set up some env vars (add to ~/.bashrc):
 Get & build various source packages in order:  
 
 ### libpng
-    $ curl ftp://ftp.simplesystems.org/pub/libpng/png/src/libpng15/libpng-1.5.14.tar.gz -o libpng.tar.gz  
-    $ tar -zxf libpng.tar.gz && cd libpng-1.5.14/
+    $ curl ftp://ftp.simplesystems.org/pub/libpng/png/src/libpng15/libpng-1.5.17.tar.gz -o libpng.tar.gz  
+    $ tar -zxf libpng.tar.gz && cd libpng-1.5.17/
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install  
