@@ -23,7 +23,7 @@ The first thing we need to do is install pixman, the pixel manipulation dependen
 
 Now we can install cairo itself in a similar manner:
 
-    $ curl  http://cairographics.org/releases/cairo-1.12.8.tar.xz -o cairo.tar.xz
+    $ curl http://cairographics.org/releases/cairo-1.12.8.tar.xz -o cairo.tar.xz
     $ tar -xJf cairo.tar.xz && cd cairo-1.12.8
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
