@@ -50,4 +50,4 @@ It is slightly out of date at the time of writing but it works well enough (with
 
 ## Possible issues
 
-If something doesn't work, file an issue with the respective projects [mojodna/heroku-buildpack-cairo](https://github.com/mojodna/heroku-buildpack-cairo) or [elspoono/node-canvas-heroku](https://github.com/elspoono/node-canvas-heroku/issues).
+If something doesn't work, file an issue with the respective projects: [mojodna/heroku-buildpack-cairo](https://github.com/mojodna/heroku-buildpack-cairo) or [elspoono/node-canvas-heroku](https://github.com/elspoono/node-canvas-heroku/issues).
