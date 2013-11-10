@@ -11,4 +11,4 @@ Welcome to the node-canvas wiki!
 
 * [[Installation - Amazon-Linux-AMI-(EC2)]]
 * [[Installation - Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
-* [[Installation heroku]]
+* [[Installation on Heroku]]
