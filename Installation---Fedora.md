@@ -16,7 +16,7 @@ NPM is installed from the box
 
 ## Installing dependencies
 
-    $ su -c 'yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel'
+    $ su -c 'yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel giflib-devel'
 
 ## Installing node-canvas
 
