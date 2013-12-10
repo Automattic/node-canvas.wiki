@@ -2,9 +2,10 @@ The following instructions target the 32bit platform since by the time this is w
 
 ## Dependencies
 Building the module requires a few dependencies:
-1.A global installation of node-gyp
-2.Python 2.7 for Windows
-3.Microsoft Visual C++ 2010 (“Express” is free) 
+
+1. A global installation of node-gyp
+2. Python 2.7 for Windows
+3. Microsoft Visual C++ 2010 (“Express” is free) 
 
 ## Installing Python for Windows
 
