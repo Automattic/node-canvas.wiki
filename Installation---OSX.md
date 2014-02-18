@@ -28,7 +28,7 @@ Now we can install cairo itself in a similar manner:
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
 
-Note; if [libpng](http://www.libpng.org/pub/png/libpng.html) fails and you get the error "error: recommended PNG functions feature could not be enabled", try [installing this binary](http://ethan.tira-thompson.com/Mac_OS_X_Ports.html) and re-running the configure step.
+If [libpng](http://www.libpng.org/pub/png/libpng.html) fails and you get the error "error: recommended PNG functions feature could not be enabled", try [installing this binary](http://ethan.tira-thompson.com/Mac_OS_X_Ports.html) and re-running the configure step.
 
 If you get the error "error: mandatory image surface backend feature could not be enabled", or "Package cairo was not found in the pkg-config search path.", the following command may resolve it:
 
