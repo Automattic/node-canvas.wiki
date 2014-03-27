@@ -12,4 +12,4 @@ Important: ``libjpeg8-dev`` is required rather than just ``libjpeg-dev``
 
 or from source:
 
-    $ npm install
+    $ npm install canvas
