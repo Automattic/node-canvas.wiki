@@ -12,8 +12,8 @@ Set up some env vars (add to ~/.bashrc):
 Get & build various source packages in order:  
 
 ### libpng
-    $ curl http://optimate.dl.sourceforge.net/project/libpng/libpng15/1.5.17/libpng-1.5.17.tar.gz -o libpng.tar.gz  
-    $ tar -zxf libpng.tar.gz && cd libpng-1.5.17/
+    $ curl -L http://sourceforge.net/projects/libpng/files/libpng15/1.5.18/libpng-1.5.18.tar.xz/download -o libpng.tar.xz
+    $ tar -Jxf libpng.tar.xz && cd libpng-1.5.18/
     $ ./configure --prefix=/usr/local   
     $ make 
     $ sudo make install  
@@ -33,7 +33,7 @@ Get & build various source packages in order:
     $ sudo make install  
 
 ### freetype
-    $ curl http://download.savannah.gnu.org/releases/freetype/freetype-2.4.11.tar.gz -o freetype.tar.gz  
+    $ curl http://public.p-knowledge.co.jp/Savannah-nongnu-mirror//freetype/freetype-2.4.11.tar.gz -o freetype.tar.gz
     $ tar -zxf freetype.tar.gz && cd freetype-2.4.11/  
     $ ./configure --prefix=/usr/local   
     $ make 
@@ -48,3 +48,8 @@ Get & build various source packages in order:
 
 
 Now npm install canvas should build & run just fine.
+
+### Having trouble with GIFs?
+    $ sudo yum install giflib-devel
+
+Then recompile node-canvas.
