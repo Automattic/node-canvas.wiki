@@ -14,7 +14,8 @@ Get & build various source packages in order:
 ### libpng
     $ curl -L http://sourceforge.net/projects/libpng/files/libpng15/1.5.18/libpng-1.5.18.tar.xz/download -o libpng.tar.xz
     $ tar -Jxf libpng.tar.xz && cd libpng-1.5.18/
-    $ ./configure --prefix=/usr/local   
+    $ ./configure --prefix=/usr/local
+      (`sudo yum -y install zlib-devel` may be required before the ./configure step.)
     $ make 
     $ sudo make install  
 
