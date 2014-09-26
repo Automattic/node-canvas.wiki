@@ -46,7 +46,7 @@ or from source:
 
     $ node-gyp rebuild
 
-## Having trouble with GIFs?
+## Having trouble with GIF or JPEGs?
 
 If you're seeing either:
 
@@ -56,8 +56,9 @@ or
 
     Error: Image given has not completed loaded
 
-on OS X then you're probably missing giflib. Install it with homebrew via:
+on OS X then you're probably missing giflib and/or libjpeg. Install it with homebrew via:
     
-    brew install giflib
+    brew install giflib # for .gif files
+    brew install libjpeg # for .jpg files
 
 Then recompile node-canvas.
