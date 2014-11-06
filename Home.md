@@ -3,7 +3,7 @@ Welcome to the node-canvas wiki!
 ## Desktop
 
 * [[Installation - OSX]]
-* [[Installation - Ubuntu]]
+* [[Installation - Ubuntu and other Debian based systems]]
 * [[Installation - Fedora]]
 * [[Installation - Windows]]
 
