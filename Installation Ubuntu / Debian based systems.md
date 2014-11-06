@@ -1,4 +1,5 @@
-Installing node-canvas on Ubuntu (and other Debian-based distributions) is easy!
+Installing node-canvas on Ubuntu (and other Debian-based distributions, even raspbian) is easy!
+
 ## Installing dependencies
 
     $ sudo apt-get update 
