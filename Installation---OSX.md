@@ -6,8 +6,8 @@ The bulk of what you see here has been compiled into the `./install` shell scrip
 
 Check for pkg-config via `$ which pkg-config`, if not found you will want to install it:
 
-    $ curl http://pkgconfig.freedesktop.org/releases/pkg-config-0.23.tar.gz -o pkgconfig.tgz
-    $ tar -zxf pkgconfig.tgz && cd pkg-config-0.23
+    $ curl http://pkgconfig.freedesktop.org/releases/pkg-config-0.28.tar.gz -o pkgconfig.tgz
+    $ tar -zxf pkgconfig.tgz && cd pkg-config-0.28
     $ ./configure && make install
 
 ## Installing Pixman
