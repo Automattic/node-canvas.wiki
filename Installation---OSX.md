@@ -10,6 +10,12 @@ Check for pkg-config via `$ which pkg-config`, if not found you will want to ins
     $ tar -zxf pkgconfig.tgz && cd pkg-config-0.28
     $ ./configure && make install
 
+If you run into an error like the following:
+
+    configure: error: Either a previously installed pkg-config or "glib-2.0 >= 2.16" could not be found. Please set GLIB_CFLAGS and GLIB_LIBS to the correct values or pass --with-internal-glib to configure to use the bundled copy.
+
+run `./configure --with-internal-glib && make install`
+
 ## Installing Pixman
 
 The first thing we need to do is install pixman, the pixel manipulation dependency of cairo.
