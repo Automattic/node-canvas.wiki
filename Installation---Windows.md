@@ -17,7 +17,7 @@ We will need the MSBuild system(which is built in VC++ 2010 Express) to build ca
 
 ## Installing cairo library
 
-You will need the [cairo library](http://cairographics.org) which is bundled in GTK. Download the GTK all-in-one bundle for [Win32](http://www.gtk.org/download/win32.php) or [Win64](http://www.gtk.org/download/win64.php) (these instructions used [that zip](http://ftp.gnome.org/pub/gnome/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip)). Unzip the contents in `C:\GTK` (if you want to change this you must modify the binding.gyp file to reflect your changes),
+You will need the [cairo library](http://cairographics.org) which is bundled in GTK. Download the GTK 2 all-in-one bundle (not GTK 3 which is missing the required libpng.lib) for [Win32](http://www.gtk.org/download/win32.php) or [Win64](http://www.gtk.org/download/win64.php) (these instructions used [that zip](http://ftp.gnome.org/pub/gnome/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip)). Unzip the contents in `C:\GTK` (if you want to change this you must modify the binding.gyp file to reflect your changes),
 and add `C:\GTK\bin` to the `PATH` environment variable in Windows, it's necessary for node-canvas runtime to load those libs. If you get linker errors you've most likely picked the wrong bundle.
 
 ## Installing node-gyp
