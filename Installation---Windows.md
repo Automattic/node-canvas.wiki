@@ -6,27 +6,21 @@ Building the node-canvas module requires:
 
 1. A global installation of [node-gyp](https://github.com/TooTallNate/node-gyp), which requires:
   - Python 2.7 for Windows
-  - Microsoft Visual C++ 2010 (“Express” is free) 
+  - Microsoft Visual C++ 2010 (or 2012/13)
 2. GTK 2
 3. For optional JPEG support (pending [#458](https://github.com/Automattic/node-canvas/pull/458)): libjpeg-turbo
 
 ## 1. Installing node-gyp
 
-### Python for Windows
+- Download and run the latest [2.7.x Python installer](http://www.python.org/getit/) (`v3.x.x` is _**not**_ supported).
+- Add Python directory (e.g `C:\Program Files\Python`) to the `PATH` environment variable.
+- Download and install the free [Visual Studio C++ 2010 Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express). Newer editions *should* work too.
+- Install node-gyp globally with `npm install -g node-gyp`.
 
-Download and run the latest [2.7.x installer](http://www.python.org/getit/) (currently "Python 2.7.3 Windows Installer"). Add Python directory (e.g `C:\Program Files\Python`) to the `PATH` environment variable.
+*Notes:*
 
-### Microsoft Visual C++ 2010 Express
-
-We will need the MSBuild system (which is built in VC++ 2010 Express). Download [VC++2010 Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express) and install it. 
-
-### node-gyp
-
-Install node-gyp with `npm`:
-
-    npm install -g node-gyp
-
-If anything goes wrong, please refer to the [node-gyp documentation](https://github.com/TooTallNate/node-gyp#installation).
+- You can force gyp to use a specific edition of VS, by providing a `--msvs_version=2013` hint to `npm install canvas` (if you're installing from scratch) or `node-gyp rebuild` (if you're building node-canvas).
+- If anything goes wrong, please refer to the [node-gyp documentation](https://github.com/TooTallNate/node-gyp#installation).
 
 ## 2. Installing GTK 2
 
@@ -35,7 +29,7 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 *Notes:*
 
 - Both GTK and Node.js need either be 64bit or 32bit to compile successfully.
-- Download GTK 2, **not GTK 3**, which is missing the required libpng. If you get linker errors you've most likely picked the wrong bundle.
+- Download GTK 2, _**not GTK 3**_, which is missing the required libpng. If you get linker errors you've most likely picked the wrong bundle.
 - If you use a different location than `C:\GTK`, modify the `binding.gyp` file to reflect this.
 
 ## 3. Installing libjpeg-turbo
@@ -46,4 +40,4 @@ Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/pr
 
 In the root of the node-canvas module you may use node-gyp to build the native module:
 
-    node-gyp configure build
+    node-gyp rebuild
