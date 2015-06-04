@@ -29,10 +29,12 @@ The first thing we need to do is install pixman, the pixel manipulation dependen
 
 Now we can install cairo itself in a similar manner:
 
-    $ curl http://cairographics.org/releases/cairo-1.14.2.tar.xz -o cairo.tar.xz
-    $ tar -xf cairo.tar.xz && cd cairo-1.14.2
+    $ curl http://cairographics.org/releases/cairo-1.12.18.tar.xz -o cairo.tar.xz
+    $ tar -xf cairo.tar.xz && cd cairo-1.12.18
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
+
+_[A bug](https://bugs.freedesktop.org/show_bug.cgi?id=84324#c13) with `cairo-1.14.2` can result in incorrect text sizing when rendering on OS X Yosemite_
 
 If [libpng](http://www.libpng.org/pub/png/libpng.html) fails and you get the error "error: recommended PNG functions feature could not be enabled", try [installing this binary](http://ethan.tira-thompson.com/Mac_OS_X_Ports.html) and re-running the configure step.
 
