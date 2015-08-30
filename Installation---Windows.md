@@ -42,3 +42,4 @@ Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/pr
 In the root of the node-canvas module you may use node-gyp to build the native module:
 
     node-gyp rebuild
+__
