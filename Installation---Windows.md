@@ -31,11 +31,16 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 
 - Both GTK and Node.js need either be 64bit or 32bit to compile successfully.
 - Download GTK 2, _**not GTK 3**_, which is missing the required libpng. If you get linker errors you've most likely picked the wrong bundle.
-- If you use a different location than `C:\GTK`, modify the `binding.gyp` file to reflect this.
+- If you use a different location than `C:\GTK`, add a `GTK_Root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --GTK_Root=C:\somewhere\GTK`.
 
 ## 3. Installing libjpeg-turbo
 
-Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/) (currently `libjpeg-turbo-1.4.0-vc.exe`) and install to its default location (`C:\libjpeg-turbo`).
+Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/) (currently `libjpeg-turbo-1.4.0-vc.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
+
+*Notes:*
+
+- Both libjpeg-turbo and Node.js need either be 64bit or 32bit to compile successfully.
+- If you use a different location, add a `jpeg_root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --jpeg_root=C:\somewhere\libjpeg-turbo`.
 
 ## Build instructions
 
