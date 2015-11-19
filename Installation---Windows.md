@@ -1,24 +1,22 @@
-The following instructions target the 32-bit platform; compiling the 64-bit version should be as easy as downloading the x64 files instead.
-
 ## Dependencies
 
 Building the node-canvas module requires:
 
 1. A global installation of [node-gyp](https://github.com/TooTallNate/node-gyp), which requires:
   - Python 2.7 for Windows
-  - Microsoft Visual C++ 2010 (or 2012/2013)
+  - Microsoft Visual C++ 2010 or later
 2. GTK 2
 3. For optional JPEG support (pending [#458](https://github.com/Automattic/node-canvas/pull/458)): libjpeg-turbo
 
 ## 1. Installing node-gyp
 
 - Run the latest [2.7.x Python installer](http://www.python.org/getit/) (`v3.x.x` is _**not**_ supported).
-- Install the free [Visual Studio C++ 2010 Express](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express).
+- Install Visual Studio. [Community](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409) and [Express](https://go.microsoft.com/fwlink/?LinkId=615464&clcid=0x409) are both free. Community is a bigger installation but provides more features; Express is sufficient. When installing, ensure that you select the option for C++ support.
 - Install node-gyp globally with `npm install -g node-gyp`.
 
 *Notes:*
 
-- Newer editions of Visual Studio *should* work too.
+- We've tested Visual Studio 2010, 2013 and 2015, x86 and x64.
 - Ensure the Python directory (e.g `C:\Program Files\Python`) is available in `PATH`.
 - You can force gyp to use a specific edition of VS, by providing a `--msvs_version=2013` hint to `npm install canvas` (if you're installing from scratch) or `node-gyp rebuild` (if you're building node-canvas).
 - If anything goes wrong, please refer to the [node-gyp documentation](https://github.com/TooTallNate/node-gyp#installation).
