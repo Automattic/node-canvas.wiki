@@ -11,7 +11,7 @@ Building the node-canvas module requires:
 ## 1. Installing node-gyp
 
 - Run the latest [2.7.x Python installer](http://www.python.org/getit/) (`v3.x.x` is _**not**_ supported).
-- Install Visual Studio. [Community](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409) and [Express](https://go.microsoft.com/fwlink/?LinkId=615464&clcid=0x409) are both free. Community is a bigger installation but provides more features; Express is sufficient. When installing, ensure that you select the option for C++ support.
+- Install Visual Studio. [Community](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409) and [Express](https://go.microsoft.com/fwlink/?LinkId=615464&clcid=0x409) are both free. Community is a bigger installation but provides more features; Express is sufficient. When installing, ensure that you select the option for C++ support. You can also try the C++ Build Tools as described [here](https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245).
 - Install node-gyp globally with `npm install -g node-gyp`.
 
 *Notes:*
