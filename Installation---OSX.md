@@ -31,7 +31,7 @@ If you encounter the following error:
           expression
             : "y" (__A), "K" (__N)
 
-Download use release >=0.34.0:
+Use release >=0.34.0 instead:
 
     $ curl http://www.cairographics.org/releases/pixman-0.34.0.tar.gz -o pixman.tar.gz
     $ tar -zxf pixman.tar.gz && cd pixman-0.34.0/
