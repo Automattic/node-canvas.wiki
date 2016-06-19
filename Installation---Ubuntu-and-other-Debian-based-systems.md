@@ -3,7 +3,7 @@ Installing node-canvas on Ubuntu (and other Debian-based distributions, even ras
 ## Installing dependencies
 
     $ sudo apt-get update 
-    $ sudo apt-get install libcairo2-dev libjpeg62-turbo-dev libpango1.0-dev libgif-dev build-essential g++
+    $ sudo apt-get install libcairo2-dev libjpeg-dev libpango1.0-dev libgif-dev build-essential g++
 
 ## Installing node-canvas
 
