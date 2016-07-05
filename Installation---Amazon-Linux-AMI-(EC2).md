@@ -16,8 +16,8 @@ Set up some env vars (add to ~/.bashrc):
 Get & build various source packages in order:  
 
 ### libpng
-    $ curl -L http://sourceforge.net/projects/libpng/files/libpng15/1.5.18/libpng-1.5.18.tar.xz/download -o libpng.tar.xz
-    $ tar -Jxf libpng.tar.xz && cd libpng-1.5.18/
+    $ curl -L http://sourceforge.net/projects/libpng/files/libpng15/1.5.27/libpng-1.5.27.tar.xz/download -o libpng.tar.xz
+    $ tar -Jxf libpng.tar.xz && cd libpng-1.5.27/
     $ ./configure --prefix=/usr/local
       (`sudo yum -y install zlib-devel` may be required before the ./configure step.)
     $ make 
@@ -31,7 +31,7 @@ Get & build various source packages in order:
     $ sudo make install
 
 ### pixman
-    $ curl http://www.cairographics.org/releases/pixman-0.28.2.tar.gz -o pixman.tar.gz  
+    $ curl https://www.cairographics.org/releases/pixman-0.28.2.tar.gz -o pixman.tar.gz  
     $ tar -zxf pixman.tar.gz && cd pixman-0.28.2/  
     $ ./configure --prefix=/usr/local   
     $ make 
@@ -45,7 +45,7 @@ Get & build various source packages in order:
     $ sudo make install 
 
 ### cairo
-    $ curl http://cairographics.org/releases/cairo-1.12.14.tar.xz -o cairo.tar.xz  
+    $ curl https://cairographics.org/releases/cairo-1.12.14.tar.xz -o cairo.tar.xz  
     $ tar -xJf cairo.tar.xz && cd cairo-1.12.14/  
     $ ./configure --disable-dependency-tracking --without-x --prefix=/usr/local 
     $ make 
