@@ -9,7 +9,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
  ```
  pacman -S mingw64/mingw-w64-x86_64-cairo 
  ```
- and the tools that will be needed to create .lib files for the linker:
+ and the tools that will be needed to create .lib files for the Visual Studio linker:
  ```
  pacman -S mingw64/mingw-w64-x86_64-binutils mingw64/mingw-w64-x86_64-tools
  ```
