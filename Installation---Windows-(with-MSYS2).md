@@ -28,7 +28,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
  rm libcairo-2.def libpng16-16.def
  ```
 
-4. Inside `binding.gyp` from node-canvas's root, the paths to the lib files are hard-coded on the Windows platform. You will have to edit it. Change `GTK_ROOT` to be `C:\msys64\mingw64`, and change `png.lib` to be `libpng16-16.lib` and `cairo.lib` to `libcairo-2.lib` and then run `node-gyp rebuild`.
+4. Inside `binding.gyp` from node-canvas's root, the paths to the lib files are hard-coded on the Windows platform. You will have to edit it. Change `GTK_ROOT` to be `C:/msys64/mingw64`, and change `png.lib` to be `libpng16-16.lib` and `cairo.lib` to `libcairo-2.lib` and then run `node-gyp rebuild`.
 
 5. The final step just involves copying all of the DLLs in `/mingw64/bin` into Canvas's `build/Release` folder. There are a lot of them, around 20MB worth. You could use Dependency Walker to figure out which ones are really needed, or you can copy them all. After that you're all done!
 
