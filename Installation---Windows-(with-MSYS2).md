@@ -34,7 +34,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
 ## JPEG, FreeType and Pango support
 
-By hand-editing the `binding.gyp` you can get all of the features of node-canvas - full Pango, FreeType and JPEG support even with libjpeg-turbo for super fast compression. You just have to generate the `.lib` files as shown above and edit the GYP file's paths, also don't forget to set the `HAVE_<lib>` to true at the very top.
+By hand-editing the `binding.gyp` you can get all of the features of node-canvas - full Pango, FreeType and JPEG support even with libjpeg-turbo for super fast compression. You just have to generate the `.lib` files as shown above and edit the GYP file's paths, also don't forget to set the `with_<lib>` to true at the very top.
 
 ## Benefits
 
