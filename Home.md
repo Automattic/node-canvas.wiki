@@ -6,6 +6,7 @@ Welcome to the node-canvas wiki!
 * [[Installation - Ubuntu and other Debian based systems]]
 * [[Installation - Fedora]]
 * [[Installation - Windows]]
+* [[Installation - Windows (with MSYS2)]]
 
 ## Cloud
 
