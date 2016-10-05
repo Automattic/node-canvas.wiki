@@ -20,7 +20,7 @@ run `./configure --with-internal-glib && make install`
 
 The first thing we need to do is install pixman, the pixel manipulation dependency of cairo.
 
-    $ curl http://www.cairographics.org/releases/pixman-0.30.0.tar.gz -o pixman.tar.gz
+    $ curl -L http://www.cairographics.org/releases/pixman-0.30.0.tar.gz -o pixman.tar.gz
     $ tar -zxf pixman.tar.gz && cd pixman-0.30.0/
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
@@ -33,14 +33,14 @@ If you encounter the following error:
 
 Use release >=0.34.0 instead:
 
-    $ curl http://www.cairographics.org/releases/pixman-0.34.0.tar.gz -o pixman.tar.gz
+    $ curl -L http://www.cairographics.org/releases/pixman-0.34.0.tar.gz -o pixman.tar.gz
     $ tar -zxf pixman.tar.gz && cd pixman-0.34.0/
 
 ## Installing Cairo
 
 Now we can install cairo itself in a similar manner:
 
-    $ curl http://www.cairographics.org/releases/cairo-1.12.18.tar.xz -o cairo.tar.xz
+    $ curl -L http://www.cairographics.org/releases/cairo-1.12.18.tar.xz -o cairo.tar.xz
     $ tar -xf cairo.tar.xz && cd cairo-1.12.18
     $ ./configure --prefix=/usr/local --disable-dependency-tracking
     $ make install
