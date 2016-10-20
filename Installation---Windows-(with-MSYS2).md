@@ -4,7 +4,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 ## Part 2 - install MSYS2 and required packages
 
 1. Get the latest 64 bit MSYS2 installer [from here](https://msys2.github.io)
-2. In the MSYS2 shell, create the `/mkdir` directory
+2. In the MSYS2 shell, create the `/mingw64` directory
 
  ```
  mkdir /mingw64 
