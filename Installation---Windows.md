@@ -6,7 +6,7 @@ Building the node-canvas module requires:
   - Python 2.7 for Windows
   - Microsoft Visual C++ 2010 or later
 2. GTK 2
-3. For optional JPEG support (pending [#458](https://github.com/Automattic/node-canvas/pull/458)): libjpeg-turbo
+3. For optional JPEG support (pending [#458](https://github.com/Automattic/node-canvas/pull/841)): libjpeg-turbo
 
 ## 1. Installing node-gyp
 
@@ -33,7 +33,7 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 
 ## 3. Installing libjpeg-turbo
 
-Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/) (currently `libjpeg-turbo-1.4.0-vc.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
+Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/files/) (currently `libjpeg-turbo-1.5.1-vc.exe` or `libjpeg-turbo-1.5.1-vc64.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
 
 *Notes:*
 
