@@ -6,7 +6,7 @@ Building the node-canvas module requires:
   - Python 2.7 for Windows
   - Microsoft Visual C++ 2010 or later
 2. GTK 2
-3. For optional JPEG support (pending [#458](https://github.com/Automattic/node-canvas/pull/841)): libjpeg-turbo
+3. For optional JPEG support (pending [#841](https://github.com/Automattic/node-canvas/pull/841)): libjpeg-turbo
 
 ## 1. Installing node-gyp
 
