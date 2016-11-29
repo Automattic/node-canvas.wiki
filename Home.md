@@ -13,3 +13,7 @@ Welcome to the node-canvas wiki!
 * [[Installation - Amazon-Linux-AMI-(EC2)]]
 * [[Installation - Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
 * [[Installation on Heroku]]
+
+## Prebuilt NPM module
+
+* [[Installation - Prebuilt]]
