@@ -14,6 +14,6 @@ Welcome to the node-canvas wiki!
 * [[Installation - Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
 * [[Installation on Heroku]]
 
-## Prebuilt NPM module
+## Prebuilt NPM module (unofficial)
 
 * [[Installation - Prebuilt]]
