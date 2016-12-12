@@ -4,13 +4,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 ## Part 2 - install MSYS2 and required packages
 
 1. Get the latest 64 bit MSYS2 installer [from here](https://msys2.github.io)
-2. In the MSYS2 shell, create the `/mingw64` directory
-
- ```
- mkdir /mingw64 
- ```
-
-3. In the MSYS2 shell, install cairo and its dependencies with pacman:
+2. In the MSYS2 shell, install cairo and its dependencies with pacman:
   
  ```
  pacman -S mingw64/mingw-w64-x86_64-cairo 
@@ -20,7 +14,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
  pacman -S mingw64/mingw-w64-x86_64-binutils mingw64/mingw-w64-x86_64-tools
  ```
 
-4. Now you just need to generate .lib files for the DLLs you need to link to. To do that:
+3. Now you just need to generate .lib files for the DLLs you need to link to. To do that:
 
  ```
  /mingw64_shell.bat # gives you a MinGW64 shell
@@ -34,7 +28,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
  rm libcairo-2.def libpng16-16.def
  ```
 
-5. Inside `binding.gyp` from node-canvas's root, the paths to the lib files are hard-coded on the Windows platform. You will have to edit it. Change `GTK_ROOT` to be `C:/msys64/mingw64`, and change `png.lib` to be `libpng16-16.lib` and `cairo.lib` to `libcairo-2.lib` and then run `node-gyp rebuild`.
+4. Inside `binding.gyp` from node-canvas's root, the paths to the lib files are hard-coded on the Windows platform. You will have to edit it. Change `GTK_ROOT` to be `C:/msys64/mingw64`, and change `png.lib` to be `libpng16-16.lib` and `cairo.lib` to `libcairo-2.lib` and then run `node-gyp rebuild`.
 
 5. The final step just involves copying all of the DLLs in `/mingw64/bin` into Canvas's `build/Release` folder. There are a lot of them, around 20MB worth. You could use Dependency Walker to figure out which ones are really needed, or you can copy them all. After that you're all done!
 
