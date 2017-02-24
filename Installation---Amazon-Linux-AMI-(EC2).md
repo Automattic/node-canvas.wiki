@@ -1,6 +1,8 @@
 **Update (02/24/2017)**: Current version of node-canvas needs the following to install from git: (`npm install automattic/node-canvas`)
 
-   $ sudo yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel giflib-devel
+
+    $ sudo yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel giflib-devel
+
 
 **Update (08/28/2015)**: On newer versions of Amazon Linux (2015.03 and above) the following command is sufficient to install node-canvas:
 
