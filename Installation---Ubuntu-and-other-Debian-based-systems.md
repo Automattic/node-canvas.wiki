@@ -7,8 +7,4 @@ Installing node-canvas on Ubuntu (and other Debian-based distributions, even ras
 
 ## Installing node-canvas
 
-    $ sudo npm install canvas
-
-or from source:
-
     $ npm install canvas
