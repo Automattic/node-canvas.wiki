@@ -10,6 +10,9 @@
     $ sudo yum install cairo-devel libjpeg-turbo-devel giflib-devel -y
 
 
+
+
+***
 The Amazon Linux AMI comes with old packages, e.g., Cairo 1.8.8.  Here's one way to get node-canvas up and running from source.  
 (As of 27 March, it has 1.12.14 on my 64bit Amazon Linux 2014.09 v1.2.0)
 
