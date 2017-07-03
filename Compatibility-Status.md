@@ -25,9 +25,7 @@ CanvasRenderingContext2D
 ### Drawing rectangles
 | Feature                      | Status
 | -------                      | ------ 
-| `clearRect()`                | 0.0.1
-| `fillRect()`                 | 0.0.1
-| `strokeRect()`               | 0.0.1
+| `clearRect()`, `fillRect()`, `strokeRect()` | 0.0.1
 
 ### Drawing text
 | Feature                      | Status
@@ -68,14 +66,14 @@ CanvasRenderingContext2D
 | `rebeccapurple`              | 1.2.0
 | `#rgba`, `#rrggbbaa` color   | No support
 
-### Fill and stroke styles
+### Gradients and patterns
 | Feature                      | Status
 | -------                      | ------ 
 | `createLinearGradient()`     | 0.0.01
 | `createRadialGradient()`     | 0.0.01
 | `createPattern()`            | 0.10.0
 
-### Fill and stroke styles
+### Shadows
 | Feature                      | Status
 | -------                      | ------ 
 | `shadowBlur`                 | 0.0.1
@@ -88,8 +86,9 @@ CanvasRenderingContext2D
 | -------                      | ------ 
 | `beginPath()`, `closePath()` | 0.0.1
 | `moveTo()`, `lineTo()`       | 0.0.1
-| `quadraticCurveTo()`         | 0.0.1
+| `quadraticCurveTo()`, `bezierCurveTo()` | 0.0.1
 | `arc()`                      | 0.0.1
+| `arcTo()`                    | 0.3.0
 | :microscope: `ellipse()`     | No support
 | `rect()`                     | 0.0.1
 
@@ -149,9 +148,25 @@ CanvasRenderingContext2D
 
 ImageData
 ---
+| Feature                      | Status
+| -------                      | ------ 
+| Basic support                | 0.1.0
+| `imageData.data` is a `Uint8ClampedArray` | 1.2.8
+| `ImageData()` constructor    | 1.3.0
 
 CanvasGradient
 ---
+| Feature                      | Status
+| -------                      | ------ 
+| Basic support                | 0.1.0
 
 CanvasPattern
 ---
+| Feature                      | Status
+| -------                      | ------ 
+| Basic support                | 0.10.0
+| :microscope: `setTransform()`| No support
+
+ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
+---
+No support
