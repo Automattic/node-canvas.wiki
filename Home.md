@@ -17,3 +17,7 @@ Welcome to the node-canvas wiki!
 ## Prebuilt NPM module (unofficial)
 
 * [[Installation - Prebuilt]]
+
+### API Support Status
+
+* [[Compatibility Status]]
