@@ -47,7 +47,7 @@ CanvasRenderingContext2D
 | `fillText()`                 | 0.0.1
 | `strokeText()`               | 0.0.1
 | `measureText()`              | 0.0.1
-| `measureText()` returns advanced text metrics | No support
+| `measureText()` returns advanced text metrics | No support, Issue #694
 
 ### Line styles
 | Feature                      | Status
