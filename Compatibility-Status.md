@@ -119,7 +119,7 @@ CanvasRenderingContext2D
 ### Transformations
 | Feature                      | Status
 | -------                      | ------ 
-| :microscope: `currentTransform` | No support
+| :microscope: `currentTransform` | No support, Issue #658
 | `rotate()`, `scale()`, `translate()`, `transform()` | 0.0.1
 | `setTransform()`             | 0.0.1
 | :microscope: `resetTransform()` | 0.0.1
