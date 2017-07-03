@@ -4,8 +4,7 @@ Canvas
 | -------                      | ------ 
 | `toBlob()`                   | No support, see `toBuffer()`
 
-### Canvas.getContext()
-
+### `getContext()`
 | Feature                      | Status
 | -------                      | ------ 
 | `getContext('2d')`           | (yes) 
@@ -13,12 +12,27 @@ Canvas
 | `getContext('webgl2')`       | No support
 | 2d `alpha` context attribute | Proposed in #935
 
-### Canvas.toDataURL()
-
+### `toDataURL()`
 | Feature                      | Status
 | -------                      | ------ 
 | `image/png` type             | 0.0.3
-| `image/jpeg` type            | 1.3.5
+| `image/jpeg` type            | 1.3.5 (2.0.0 on Windows)
+
+### :warning: Non-standard APIs
+| Feature                      | Status
+| -------                      | ------
+| `new Canvas(..., 'pdf')      | 0.11.0
+| `new Canvas(..., 'svg')      | 1.2.0
+| `new Canvas(Backend)`        | 2.0.0
+| `pngStream()`                | 0.0.2, returns a true `Stream` in 0.5.2
+| `jpegStream()`               | 0.9.0 (2.0.0 on Windows)
+| `pdfStream()`                | 1.5.0 **TODO this is undocumented**
+| `toBuffer()`                 | 0.0.1
+| `toBuffer('raw')`            | 1.6.0
+| `toBuffer(callback)` (async) | 0.0.3
+| `toBuffer` PNG filters, compression level | 1.1.0
+| `toDataURL(callback) (async) | 0.0.3
+| `registerFont()`             | 2.0.0
 
 CanvasRenderingContext2D
 ---
@@ -120,7 +134,7 @@ CanvasRenderingContext2D
 | Feature                      | Status
 | -------                      | ------ 
 | `drawImage()`                | 0.0.8
-| `ImageBitmap` as source image | No support
+| `ImageBitmap` as source image| No support
 
 ### Pixel manipulation
 | Feature                      | Status
@@ -146,6 +160,15 @@ CanvasRenderingContext2D
 | -------                      | ------ 
 | `addHitRegion()`, `removeHitRegion()`, `clearHitRegions()` | No support, not applicable
 
+### :warning: Non-standard APIs
+| Feature                      | Status
+| -------                      | ------ 
+| `patternQuality`
+| `textDrawingMode`
+| `filter`
+| additional global composite operators |
+| `antialias`
+
 ImageData
 ---
 | Feature                      | Status
@@ -166,6 +189,15 @@ CanvasPattern
 | -------                      | ------ 
 | Basic support                | 0.10.0
 | :microscope: `setTransform()`| No support
+
+Image
+---
+| Feature                      | Status
+| -------                      | ------ 
+| Basic support                | 0.0.6
+| `src = dataurl`              | 0.8.0
+| :warning: `src = buffer`     | 0.0.6
+| :warning: `dataMode`         | 0.12.1
 
 ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
 ---
