@@ -1,0 +1,157 @@
+Canvas
+---
+| Feature                      | Status
+| -------                      | ------ 
+| `toBlob()`                   | No support, see `toBuffer()`
+
+### Canvas.getContext()
+
+| Feature                      | Status
+| -------                      | ------ 
+| `getContext('2d')`           | (yes) 
+| `getContext('webgl')`        | No support
+| `getContext('webgl2')`       | No support
+| 2d `alpha` context attribute | Proposed in #935
+
+### Canvas.toDataURL()
+
+| Feature                      | Status
+| -------                      | ------ 
+| `image/png` type             | 0.0.3
+| `image/jpeg` type            | 1.3.5
+
+CanvasRenderingContext2D
+---
+### Drawing rectangles
+| Feature                      | Status
+| -------                      | ------ 
+| `clearRect()`                | 0.0.1
+| `fillRect()`                 | 0.0.1
+| `strokeRect()`               | 0.0.1
+
+### Drawing text
+| Feature                      | Status
+| -------                      | ------ 
+| `fillText()`                 | 0.0.1
+| `strokeText()`               | 0.0.1
+| `measureText()`              | 0.0.1
+| `measureText()` returns advanced text metrics | No support
+
+### Line styles
+| Feature                      | Status
+| -------                      | ------ 
+| `lineWidth`                  | 0.0.1
+| `lineCap`                    | 0.0.1
+| `lineJoin`                   | 0.0.1
+| `miterLimit`                 | 0.0.1
+| `getLineDash()`              | 1.1.4
+| `setLineDash()`              | 1.1.4
+| `lineDashOffset`             | 1.1.4
+
+### Text styles
+| Feature                      | Status
+| -------                      | ------ 
+| `font`                       | 0.0.2
+| `textAlign`                  | 0.0.2
+| `textBaseline`               | 0.0.2
+| :microscope: `direction`     | No support
+
+### Fill and stroke styles
+| Feature                      | Status
+| -------                      | ------ 
+| `fillStyle`                  | 0.0.1
+| `strokeStyle`                | 0.0.1
+| `#rgb`, `#rrggbb`            | 0.0.1
+| `rgb()`, `rgba()`            | 0.0.1
+| `hsl()`, `hsla()`            | 1.2.0
+| `transparent`                | 0.0.1
+| `rebeccapurple`              | 1.2.0
+| `#rgba`, `#rrggbbaa` color   | No support
+
+### Fill and stroke styles
+| Feature                      | Status
+| -------                      | ------ 
+| `createLinearGradient()`     | 0.0.01
+| `createRadialGradient()`     | 0.0.01
+| `createPattern()`            | 0.10.0
+
+### Fill and stroke styles
+| Feature                      | Status
+| -------                      | ------ 
+| `shadowBlur`                 | 0.0.1
+| `shadowColor`                | 0.0.1
+| `shadowOffsetX`              | 0.0.1
+| `shadowOffsetY`              | 0.0.1
+
+### Paths
+| Feature                      | Status
+| -------                      | ------ 
+| `beginPath()`, `closePath()` | 0.0.1
+| `moveTo()`, `lineTo()`       | 0.0.1
+| `quadraticCurveTo()`         | 0.0.1
+| `arc()`                      | 0.0.1
+| :microscope: `ellipse()`     | No support
+| `rect()`                     | 0.0.1
+
+### Drawing paths
+| Feature                      | Status
+| -------                      | ------ 
+| `fill()`, `stroke()`         | 0.0.1
+| `drawFocusIfNeeded()`        | No support, not applicable
+| `scrollPathIntoView()`       | No support, not applicable
+| `clip()`                     | 0.0.1
+| `isPointInPath()`            | 0.0.1
+| `isPointInStroke()`          | No support
+
+### Transformations
+| Feature                      | Status
+| -------                      | ------ 
+| :microscope: `currentTransform` | No support
+| `rotate()`, `scale()`, `translate()`, `transform()` | 0.0.1
+| `setTransform()`             | 0.0.1
+| :microscope: `resetTransform()` | 0.0.1
+
+### Compositing
+| Feature                      | Status
+| -------                      | ------ 
+| `globalAlpha`                | 0.0.1
+| `globalCompositeOperation`   | 0.0.1
+
+### Drawing images
+| Feature                      | Status
+| -------                      | ------ 
+| `drawImage()`                | 0.0.8
+| `ImageBitmap` as source image | No support
+
+### Pixel manipulation
+| Feature                      | Status
+| -------                      | ------ 
+| `createImageData()`          | 0.1.0
+| `getImageData()`             | 0.1.0
+| `putImageData()`             | 0.1.0
+
+### Image smoothing
+| Feature                      | Status
+| -------                      | ------ 
+| :microscope: `imageSmoothingEnabled` | 1.0.2
+
+### The canvas state
+| Feature                      | Status
+| -------                      | ------ 
+| `save()`                     | 0.0.1
+| `restore()`                  | 0.0.1
+| `canvas`                     | 0.0.1
+
+### Hit regions
+| Feature                      | Status
+| -------                      | ------ 
+| `addHitRegion()`, `removeHitRegion()`, `clearHitRegions()` | No support, not applicable
+
+ImageData
+---
+
+CanvasGradient
+---
+
+CanvasPattern
+---
