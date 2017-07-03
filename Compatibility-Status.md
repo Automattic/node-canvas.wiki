@@ -201,4 +201,4 @@ Image
 
 ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
 ---
-No support
+No support, Issue #876
