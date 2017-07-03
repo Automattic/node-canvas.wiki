@@ -18,6 +18,6 @@ Welcome to the node-canvas wiki!
 
 * [[Installation - Prebuilt]]
 
-### API Support Status
+## API Support Status
 
 * [[Compatibility Status]]
