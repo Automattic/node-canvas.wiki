@@ -31,7 +31,7 @@ Canvas
 | `toBuffer('raw')`            | 1.6.0
 | `toBuffer(callback)` (async) | 0.0.3
 | `toBuffer` PNG filters, compression level | 1.1.0
-| `toDataURL(callback) (async) | 0.0.3
+| `toDataURL(callback)` (async) | 0.0.3
 | `registerFont()`             | 2.0.0
 
 CanvasRenderingContext2D
