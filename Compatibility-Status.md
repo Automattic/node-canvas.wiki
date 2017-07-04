@@ -72,6 +72,7 @@ CanvasRenderingContext2D
 | Feature                      | Status
 | -------                      | ------ 
 | `fillStyle`                  | 0.0.1
+| :warning: `fillColor`        | 0.3.0
 | `strokeStyle`                | 0.0.1
 | `#rgb`, `#rrggbb`            | 0.0.1
 | `rgb()`, `rgba()`            | 0.0.1
