@@ -21,8 +21,8 @@ Canvas
 ### :warning: Non-standard APIs
 | Feature                      | Status
 | -------                      | ------
-| `new Canvas(..., 'pdf')      | 0.11.0
-| `new Canvas(..., 'svg')      | 1.2.0
+| `new Canvas(..., 'pdf')`      | 0.11.0
+| `new Canvas(..., 'svg')`      | 1.2.0
 | `new Canvas(Backend)`        | 2.0.0
 | `pngStream()`                | 0.0.2, returns a true `Stream` in 0.5.2
 | `jpegStream()`               | 0.9.0 (2.0.0 on Windows)
@@ -47,7 +47,7 @@ CanvasRenderingContext2D
 | `fillText()`                 | 0.0.1
 | `strokeText()`               | 0.0.1
 | `measureText()`              | 0.0.1
-| `measureText()` returns advanced text metrics | 2.0.0: actualBoundingBoxLeft, actualBoundingBoxRight, actualBoundingBoxAscent, actualBoundingBoxDescent, emHeightAscent, emHeightDescent, alphabeticBaseline (all but hangingBaseline, ideographicBaseline, fontBoundingBoxAscent, fontBoundingBoxDescent)
+| `measureText()` returns advanced text metrics | 2.0.0: `actualBoundingBoxLeft`, `actualBoundingBoxRight`, `actualBoundingBoxAscent`, `actualBoundingBoxDescent`, `emHeightAscent`, `emHeightDescent`, `alphabeticBaseline` (all but `hangingBaseline`, `ideographicBaseline`, `fontBoundingBoxAscent`, `fontBoundingBoxDescent`)
 
 ### Line styles
 | Feature                      | Status
