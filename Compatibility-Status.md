@@ -47,7 +47,7 @@ CanvasRenderingContext2D
 | `fillText()`                 | 0.0.1
 | `strokeText()`               | 0.0.1
 | `measureText()`              | 0.0.1
-| `measureText()` returns advanced text metrics | No support, Issue #694
+| `measureText()` returns advanced text metrics | No support
 
 ### Line styles
 | Feature                      | Status
@@ -66,7 +66,7 @@ CanvasRenderingContext2D
 | `font`                       | 0.0.2
 | `textAlign`                  | 0.0.2
 | `textBaseline`               | 0.0.2
-| :microscope: `direction`     | No support
+| :microscope: `direction`     | No support, Issue #694
 
 ### Fill and stroke styles
 | Feature                      | Status
