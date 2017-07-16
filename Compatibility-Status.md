@@ -10,7 +10,8 @@ Canvas
 | `getContext('2d')`           | (yes) 
 | `getContext('webgl')`        | No support
 | `getContext('webgl2')`       | No support
-| 2d `alpha` context attribute | Proposed in #935
+| 2d `alpha` context attribute | 2.0.0
+| :microscope: 2d `pixelFormat` context attribute | 2.0.0 (`"A8"`, `"RGB24"`, `"RGB16_565"`, `"A1"`, `"RGB30"`)
 
 ### `toDataURL()`
 | Feature                      | Status
