@@ -3,10 +3,10 @@
 Building the node-canvas module requires:
 
 1. A global installation of [node-gyp](https://github.com/TooTallNate/node-gyp), which requires:
-  - Python 2.7 for Windows
-  - Microsoft Visual C++ 2010 or later
+   - Python 2.7 for Windows
+   - Microsoft Visual C++ 2010 or later
 2. GTK 2
-3. For optional JPEG support (pending [#841](https://github.com/Automattic/node-canvas/pull/841)): libjpeg-turbo
+3. For optional JPEG support (node-canvas 2.0 and later): libjpeg-turbo
 
 ## Install with Chocolatey
 
@@ -25,9 +25,9 @@ All the dependencies can be installed with [Chocolatey](https://chocolatey.org),
 
 *Notes:*
 
-- We've tested Visual Studio 2010, 2013 and 2015, x86 and x64.
+- We've tested Visual Studio 2010, 2013, 2015 and 2017, x86 and x64.
 - Ensure the Python directory (e.g `C:\Program Files\Python`) is available in `PATH`.
-- You can force gyp to use a specific edition of VS, by providing a `--msvs_version=2013` hint to `npm install canvas` (if you're installing from scratch) or `node-gyp rebuild` (if you're building node-canvas).
+- You can force gyp to use a specific edition of VS by providing a `--msvs_version=2017` hint to `npm install canvas` (if you're installing from scratch) or `node-gyp rebuild` (if you're building node-canvas).
 - If anything goes wrong, please refer to the [node-gyp documentation](https://github.com/TooTallNate/node-gyp#installation).
 
 ### 2. Installing GTK 2
@@ -40,7 +40,7 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 - Download GTK 2, _**not GTK 3**_, which is missing the required libpng. If you get linker errors you've most likely picked the wrong bundle.
 - If you use a different location than `C:\GTK`, add a `GTK_Root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --GTK_Root=C:\somewhere\GTK`.
 
-### 3. Installing libjpeg-turbo
+### 3. Installing libjpeg-turbo (optional, for JPEG support; node-canvas 2.0 and later)
 
 Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/files/) (currently `libjpeg-turbo-1.5.1-vc.exe` or `libjpeg-turbo-1.5.1-vc64.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
 
