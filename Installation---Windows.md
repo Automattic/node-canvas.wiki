@@ -2,9 +2,7 @@
 
 Building the node-canvas module requires:
 
-1. A global installation of [node-gyp](https://github.com/TooTallNate/node-gyp), which requires:
-   - Python 2.7 for Windows
-   - Microsoft Visual C++ 2010 or later
+1. A global installation of node-gyp.
 2. GTK 2
 3. For optional JPEG support (node-canvas 2.0 and later): libjpeg-turbo
 
@@ -19,16 +17,7 @@ All the dependencies can be installed with [Chocolatey](https://chocolatey.org),
 
 ### 1. Installing node-gyp
 
-- Run the latest [2.7.x Python installer](http://www.python.org/getit/) (`v3.x.x` is _**not**_ supported).
-- Install Visual Studio. [Community](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409) and [Express](https://go.microsoft.com/fwlink/?LinkId=615464&clcid=0x409) are both free. Community is a bigger installation but provides more features; Express is sufficient. When installing, ensure that you select the option for C++ support. You can also try the C++ Build Tools as described [here](https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245).
-- Install node-gyp globally with `npm install -g node-gyp`.
-
-*Notes:*
-
-- We've tested Visual Studio 2010, 2013, 2015 and 2017, x86 and x64.
-- Ensure the Python directory (e.g `C:\Program Files\Python`) is available in `PATH`.
-- You can force gyp to use a specific edition of VS by providing a `--msvs_version=2017` hint to `npm install canvas` (if you're installing from scratch) or `node-gyp rebuild` (if you're building node-canvas).
-- If anything goes wrong, please refer to the [node-gyp documentation](https://github.com/TooTallNate/node-gyp#installation).
+Follow the instructions here: https://github.com/nodejs/node-gyp#on-windows
 
 ### 2. Installing GTK 2
 
@@ -49,8 +38,6 @@ Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/pr
 - Both libjpeg-turbo and Node.js need either be 64bit or 32bit to compile successfully.
 - If you use a different location, add a `jpeg_root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --jpeg_root=C:\somewhere\libjpeg-turbo`.
 
-### Build instructions
+### 4. Installing node-canvas
 
-In the root of the node-canvas module you may use node-gyp to build the native module:
-
-    node-gyp rebuild
+After all dependencies are setup, `npm install canvas` or `yarn add canvas`.
