@@ -68,6 +68,15 @@ CanvasRenderingContext2D
 | `textAlign`                  | 0.0.2
 | `textBaseline`               | 0.0.2
 | :microscope: `direction`     | No support, Issue #694
+| `font` supports `font-stretch` values | No support
+| `font` supports `variant`    | 1.6.5
+| `font` supports `line-height` | No support, not applicable
+| `font` shorthand values may be in any order | Proposed, #944
+| `font` supports size keywords (`xx-small`, etc.) | No support
+| `font` supports `larger`, `smaller` sizes | No support
+| `font` supports `rem`, `em`, `q` sizes | Proposed, #944
+| `font` supports `ch`, `ex`, `cap`, `ic` sizes | No support
+| `font` supports `vh`, `vw`, `vmin`, vmax`, `vi`, `vb`, `lh`, `rlh` | No support, not applicable
 
 ### Fill and stroke styles
 | Feature                      | Status
