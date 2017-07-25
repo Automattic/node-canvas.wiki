@@ -114,7 +114,7 @@ CanvasRenderingContext2D
 | `quadraticCurveTo()`, `bezierCurveTo()` | 0.0.1
 | `arc()`                      | 0.0.1
 | `arcTo()`                    | 0.3.0
-| :microscope: `ellipse()`     | No support
+| :microscope: `ellipse()`     | Proposed in #946
 | `rect()`                     | 0.0.1
 
 ### Drawing paths
