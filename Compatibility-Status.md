@@ -76,7 +76,7 @@ CanvasRenderingContext2D
 | `font` supports `larger`, `smaller` sizes | No support
 | `font` supports `rem`, `em`, `q` sizes | Proposed, #944
 | `font` supports `ch`, `ex`, `cap`, `ic` sizes | No support
-| `font` supports `vh`, `vw`, `vmin`, vmax`, `vi`, `vb`, `lh`, `rlh` | No support, not applicable
+| `font` supports `vh`, `vw`, `vmin`, `vmax`, `vi`, `vb`, `lh`, `rlh` | No support, not applicable
 
 ### Fill and stroke styles
 | Feature                      | Status
