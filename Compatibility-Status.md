@@ -209,7 +209,7 @@ Image
 | `src = dataurl`              | 0.8.0
 | :warning: `src = buffer`     | 0.0.6
 | :warning: `dataMode`         | 0.12.1
-| `src = svgdata`              | No support
+| `src = svgdata`              | Proposed in https://github.com/Automattic/node-canvas/pull/811
 
 ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
 ---
