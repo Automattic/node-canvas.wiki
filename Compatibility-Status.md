@@ -114,7 +114,7 @@ CanvasRenderingContext2D
 | `quadraticCurveTo()`, `bezierCurveTo()` | 0.0.1
 | `arc()`                      | 0.0.1
 | `arcTo()`                    | 0.3.0
-| :microscope: `ellipse()`     | Proposed in #946
+| :microscope: `ellipse()`     | 2.0.0
 | `rect()`                     | 0.0.1
 
 ### Drawing paths
@@ -209,8 +209,8 @@ Image
 | `src = dataurl`              | 0.8.0
 | :warning: `src = buffer`     | 0.0.6
 | :warning: `dataMode`         | 0.12.1
-| `src = svgdata`              | Proposed in https://github.com/Automattic/node-canvas/pull/811
+| `src = svgdata`              | 2.0.0, but SVG is rasterized with source dimensions ([Issue #957](https://github.com/Automattic/node-canvas/issues/957))
 
 ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
 ---
-No support, Issue #876
+No support, [Issue #876](https://github.com/Automattic/node-canvas/issues/876)
