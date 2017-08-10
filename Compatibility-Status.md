@@ -71,10 +71,10 @@ CanvasRenderingContext2D
 | `font` supports `font-stretch` values | No support
 | `font` supports `variant`    | 1.6.5
 | `font` supports `line-height` | No support, not applicable
-| `font` shorthand values may be in any order | Proposed, #944
+| `font` shorthand values may be in any order | 2.0.0
 | `font` supports size keywords (`xx-small`, etc.) | No support
 | `font` supports `larger`, `smaller` sizes | No support
-| `font` supports `rem`, `em`, `q` sizes | Proposed, #944
+| `font` supports `rem`, `em`, `q` sizes | 2.0.0
 | `font` supports `ch`, `ex`, `cap`, `ic` sizes | No support
 | `font` supports `vh`, `vw`, `vmin`, `vmax`, `vi`, `vb`, `lh`, `rlh` | No support, not applicable
 
