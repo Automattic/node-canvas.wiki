@@ -66,7 +66,7 @@ CanvasRenderingContext2D
 | -------                      | ------ 
 | `font`                       | 0.0.2
 | `textAlign`                  | 0.0.2
-| `textBaseline`               | 0.0.2
+| `textBaseline`               | 0.0.2; No support for "ideographic" or "hanging"
 | :microscope: `direction`     | No support, Issue #694
 | `font` supports `font-stretch` values | No support
 | `font` supports `variant`    | 1.6.5
