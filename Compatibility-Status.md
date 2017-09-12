@@ -89,7 +89,7 @@ CanvasRenderingContext2D
 | `hsl()`, `hsla()`            | 1.2.0
 | `transparent`                | 0.0.1
 | `rebeccapurple`              | 1.2.0
-| `#rgba`, `#rrggbbaa` color   | No support
+| `#rgba`, `#rrggbbaa` color   | 2.0.0
 
 ### Gradients and patterns
 | Feature                      | Status
