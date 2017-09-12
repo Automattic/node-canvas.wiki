@@ -130,7 +130,8 @@ CanvasRenderingContext2D
 ### Transformations
 | Feature                      | Status
 | -------                      | ------ 
-| :microscope: `currentTransform` | No support, Issue #658
+| :microscope: `currentTransform` | 2.0.0
+| :microscope: `currentTransform` returns/accepts a `DOMMatrix` | 2.0.0
 | `rotate()`, `scale()`, `translate()`, `transform()` | 0.0.1
 | `setTransform()`             | 0.0.1
 | :microscope: `resetTransform()` | 0.0.1
