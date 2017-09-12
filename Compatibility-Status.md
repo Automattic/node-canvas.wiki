@@ -210,7 +210,7 @@ Image
 | `src = dataurl`              | 0.8.0
 | :warning: `src = buffer`     | 0.0.6
 | :warning: `dataMode`         | 0.12.1
-| `src = svgdata`              | 2.0.0, but SVG is rasterized with source dimensions ([Issue #957](https://github.com/Automattic/node-canvas/issues/957))
+| `src = svgdata`              | 2.0.0
 
 ImageBitmap, ImageBitmapFactories, ImageBitmapRenderingContext
 ---
