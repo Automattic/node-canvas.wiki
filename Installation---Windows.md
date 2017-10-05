@@ -11,7 +11,7 @@ Building the node-canvas module requires:
 All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
 
 1. `choco install -y python2 gtk-runtime microsoft-build-tools libjpeg-turbo`.
-2. `npm install canvas` or `yarn install node-canvas`.
+2. `npm install canvas` or `yarn add node-canvas`.
 
 ## Install Manually
 
