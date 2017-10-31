@@ -10,9 +10,7 @@ Building the node-canvas module requires:
 
 All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
 
-Does this need to be in admin mode?  Does this need to be npm install -g canvas?
-
-1. `choco install -y python2 gtk-runtime microsoft-build-tools libjpeg-turbo`.
+1. `choco install -y python2 gtk-runtime microsoft-build-tools libjpeg-turbo` (may require sudo/Administrator).
 2. You will need the [cairo](http://cairographics.org) library which is bundled in GTK. Download the GTK 2 bundle for [Win32](http://ftp.gnome.org/pub/GNOME/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) or [Win64](http://ftp.gnome.org/pub/GNOME/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip). Unzip the contents in `C:\GTK`.
 3. `npm install canvas` or `yarn add node-canvas`.
 
