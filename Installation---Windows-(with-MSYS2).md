@@ -16,7 +16,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
 3. Now you just need to generate .lib files for the DLLs you need to link to. To do that:
 
-* [[see - #script-to-generate-lib-files]]
+* [[see - Installation---Windows-(with-MSYS2)#script-to-generate-lib-files]]
 
  ```
  /mingw64_shell.bat # gives you a MinGW64 shell
