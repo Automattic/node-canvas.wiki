@@ -67,14 +67,13 @@ var lines=dlls.map(function(file){
 }).join('\r\n')
 
 var newlibs=dlls.map(function(file){
- return file.replace(/dll$/,'lib');
+ return "            '-l<(GTK_Root)/lib/"+file.replace(/dll$/,'lib')+"'";
 }).join(',\r\n')
 
 console.log('\r\n'+lines+'\r\n\r\n new lib lines: \r\n'+newlibs+'\r\n\r\n')
-
 ```
 
-ther result is:
+the result is:
 
 open C:\msys64\mingw64.exe and paste it
 ```bash
@@ -109,13 +108,14 @@ rm libpng16-16.def
 
 
  new lib lines:
-libcairo-2.lib,
-libfreetype-6.lib,
-libglib-2.0-0.lib,
-libgobject-2.0-0.lib,
-libpango-1.0-0.lib,
-libpangocairo-1.0-0.lib,
-libpng16-16.lib
+            '-l<(GTK_Root)/lib/libcairo-2.lib',
+            '-l<(GTK_Root)/lib/libcairo-2.lib',
+            '-l<(GTK_Root)/lib/libfreetype-6.lib',
+            '-l<(GTK_Root)/lib/libglib-2.0-0.lib',
+            '-l<(GTK_Root)/lib/libgobject-2.0-0.lib',
+            '-l<(GTK_Root)/lib/libpango-1.0-0.lib',
+            '-l<(GTK_Root)/lib/libpangocairo-1.0-0.lib',
+            '-l<(GTK_Root)/lib/libpng16-16.lib'
 
 ```
 
