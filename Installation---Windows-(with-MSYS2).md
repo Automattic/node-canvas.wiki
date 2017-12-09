@@ -48,6 +48,7 @@ MSYS is currently the recommended way to get Pango and the whole GTK stack, so y
 node script (just type node, and paste it in repel)
 
 ```javascript
+
 var dir='c:/msys64/mingw64'
 var printdir='/c/msys64/mingw64'
 var libs="cairo|png|pangocairo|pango|freetype|glib|gobject".split("|");
@@ -64,13 +65,20 @@ var lines=dlls.map(function(file){
         'rm '+deffile+'\r\n'
 
 }).join('\r\n')
-console.log('\r\n'+lines)
+
+var newlibs=dlls.map(function(file){
+ return file.replace(/dll$/,'lib');
+}).join(',\r\n')
+
+console.log('\r\n'+lines+'\r\n\r\n new lib lines: \r\n'+newlibs+'\r\n\r\n')
+
 ```
 
 ther result is:
 
 open C:\msys64\mingw64.exe and paste it
 ```bash
+
 gendef /c/msys64/mingw64/bin/libcairo-2.dll
 dlltool -d libcairo-2.def /c/msys64/mingw64/lib/libcairo-2.lib
 rm libcairo-2.def
@@ -98,5 +106,16 @@ rm libpangocairo-1.0-0.def
 gendef /c/msys64/mingw64/bin/libpng16-16.dll
 dlltool -d libpng16-16.def /c/msys64/mingw64/lib/libpng16-16.lib
 rm libpng16-16.def
+
+
+ new lib lines:
+libcairo-2.lib,
+libfreetype-6.lib,
+libglib-2.0-0.lib,
+libgobject-2.0-0.lib,
+libpango-1.0-0.lib,
+libpangocairo-1.0-0.lib,
+libpng16-16.lib
+
 ```
 
