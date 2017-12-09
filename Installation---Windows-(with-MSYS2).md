@@ -109,7 +109,6 @@ rm libpng16-16.def
 
  new lib lines:
             '-l<(GTK_Root)/lib/libcairo-2.lib',
-            '-l<(GTK_Root)/lib/libcairo-2.lib',
             '-l<(GTK_Root)/lib/libfreetype-6.lib',
             '-l<(GTK_Root)/lib/libglib-2.0-0.lib',
             '-l<(GTK_Root)/lib/libgobject-2.0-0.lib',
