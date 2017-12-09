@@ -47,14 +47,18 @@ MSYS is currently the recommended way to get Pango and the whole GTK stack, so y
 
 node script (just type node, and paste it in repel)
 
+
+
 ```javascript
 
 var dir='c:/msys64/mingw64'
 var printdir='/c/msys64/mingw64'
-var libs="cairo|png|pangocairo|pango|freetype|glib|gobject".split("|");
-var re=new RegExp( "^(lib|)("+libs.join('|')+")[\\d\\b\\-\\.]+dll$" );
-var dlls=require('fs').readdirSync(dir+'/bin').filter(function(a){ return a.match(re)}) 
-var lines=dlls.map(function(file){
+function findandmakelibscommands(libnames)
+{
+ var libs=libnames.split("|")
+ var re=new RegExp( "^(lib|)("+libs.join('|')+")[\\d\\b\\-\\.]+dll$" );
+ var dlls=require('fs').readdirSync(dir+'/bin').filter(function(a){ return a.match(re)}) 
+ var lines=dlls.map(function(file){
 
  var dllfile=printdir+'/bin/'+file;
  var libfile=printdir+'/lib/'+file.replace(/dll$/,'lib');
@@ -72,13 +76,17 @@ var newlibs=dlls.map(function(file){
 
 console.log('\r\n'+lines+'\r\n\r\n new lib lines: \r\n'+newlibs+'\r\n\r\n')
 
-
+}
+findandmakelibscommands("cairo|png|pangocairo|pango|freetype|glib|gobject") // canvas 
+findandmakelibscommands("rsvg|gio|gdk_pixbuf|intl") // rsvg
+ 
 ```
 
 the result is:
 
 open C:\msys64\mingw64.exe and paste it
 ```bash
+> findandmakelibscommands("cairo|png|pangocairo|pango|freetype|glib|gobject") // canvas
 
 gendef /c/msys64/mingw64/bin/libcairo-2.dll
 dlltool -d libcairo-2.def -l /c/msys64/mingw64/lib/libcairo-2.lib
@@ -117,6 +125,34 @@ rm libpng16-16.def
             '-l<(GTK_Root)/lib/libpango-1.0-0.lib',
             '-l<(GTK_Root)/lib/libpangocairo-1.0-0.lib',
             '-l<(GTK_Root)/lib/libpng16-16.lib'
+
+
+
+> findandmakelibscommands("rsvg|gio|gdk_pixbuf|intl") // rsvg
+
+gendef /c/msys64/mingw64/bin/libgdk_pixbuf-2.0-0.dll
+dlltool -d libgdk_pixbuf-2.0-0.def -l /c/msys64/mingw64/lib/libgdk_pixbuf-2.0-0.lib
+rm libgdk_pixbuf-2.0-0.def
+
+gendef /c/msys64/mingw64/bin/libgio-2.0-0.dll
+dlltool -d libgio-2.0-0.def -l /c/msys64/mingw64/lib/libgio-2.0-0.lib
+rm libgio-2.0-0.def
+
+gendef /c/msys64/mingw64/bin/libintl-8.dll
+dlltool -d libintl-8.def -l /c/msys64/mingw64/lib/libintl-8.lib
+rm libintl-8.def
+
+gendef /c/msys64/mingw64/bin/librsvg-2-2.dll
+dlltool -d librsvg-2-2.def -l /c/msys64/mingw64/lib/librsvg-2-2.lib
+rm librsvg-2-2.def
+
+
+ new lib lines:
+            '-l<(GTK_Root)/lib/libgdk_pixbuf-2.0-0.lib',
+            '-l<(GTK_Root)/lib/libgio-2.0-0.lib',
+            '-l<(GTK_Root)/lib/libintl-8.lib',
+            '-l<(GTK_Root)/lib/librsvg-2-2.lib'
+
 
 ```
 
