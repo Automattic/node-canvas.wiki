@@ -61,7 +61,7 @@ var lines=dlls.map(function(file){
  var deffile=file.replace(/dll$/,'def');
 
  return 'gendef '+dllfile+'\r\n'+
-        'dlltool -d '+deffile+' '+libfile+' \r\n'+
+        'dlltool -d '+deffile+' -l '+libfile+' \r\n'+
         'rm '+deffile+'\r\n'
 
 }).join('\r\n')
@@ -71,6 +71,8 @@ var newlibs=dlls.map(function(file){
 }).join(',\r\n')
 
 console.log('\r\n'+lines+'\r\n\r\n new lib lines: \r\n'+newlibs+'\r\n\r\n')
+
+
 ```
 
 the result is:
@@ -79,31 +81,31 @@ open C:\msys64\mingw64.exe and paste it
 ```bash
 
 gendef /c/msys64/mingw64/bin/libcairo-2.dll
-dlltool -d libcairo-2.def /c/msys64/mingw64/lib/libcairo-2.lib
+dlltool -d libcairo-2.def -l /c/msys64/mingw64/lib/libcairo-2.lib
 rm libcairo-2.def
 
 gendef /c/msys64/mingw64/bin/libfreetype-6.dll
-dlltool -d libfreetype-6.def /c/msys64/mingw64/lib/libfreetype-6.lib
+dlltool -d libfreetype-6.def -l /c/msys64/mingw64/lib/libfreetype-6.lib
 rm libfreetype-6.def
 
 gendef /c/msys64/mingw64/bin/libglib-2.0-0.dll
-dlltool -d libglib-2.0-0.def /c/msys64/mingw64/lib/libglib-2.0-0.lib
+dlltool -d libglib-2.0-0.def -l /c/msys64/mingw64/lib/libglib-2.0-0.lib
 rm libglib-2.0-0.def
 
 gendef /c/msys64/mingw64/bin/libgobject-2.0-0.dll
-dlltool -d libgobject-2.0-0.def /c/msys64/mingw64/lib/libgobject-2.0-0.lib
+dlltool -d libgobject-2.0-0.def -l /c/msys64/mingw64/lib/libgobject-2.0-0.lib
 rm libgobject-2.0-0.def
 
 gendef /c/msys64/mingw64/bin/libpango-1.0-0.dll
-dlltool -d libpango-1.0-0.def /c/msys64/mingw64/lib/libpango-1.0-0.lib
+dlltool -d libpango-1.0-0.def -l /c/msys64/mingw64/lib/libpango-1.0-0.lib
 rm libpango-1.0-0.def
 
 gendef /c/msys64/mingw64/bin/libpangocairo-1.0-0.dll
-dlltool -d libpangocairo-1.0-0.def /c/msys64/mingw64/lib/libpangocairo-1.0-0.lib
+dlltool -d libpangocairo-1.0-0.def -l /c/msys64/mingw64/lib/libpangocairo-1.0-0.lib
 rm libpangocairo-1.0-0.def
 
 gendef /c/msys64/mingw64/bin/libpng16-16.dll
-dlltool -d libpng16-16.def /c/msys64/mingw64/lib/libpng16-16.lib
+dlltool -d libpng16-16.def -l /c/msys64/mingw64/lib/libpng16-16.lib
 rm libpng16-16.def
 
 
