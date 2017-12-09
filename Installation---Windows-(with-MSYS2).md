@@ -39,3 +39,62 @@ By hand-editing the `binding.gyp` you can get all of the features of node-canvas
 ## Benefits
 
 MSYS is currently the recommended way to get Pango and the whole GTK stack, so you probably won't get more up-to-date libraries any other way. It is possible but difficult to compile Cairo on Windows, and the [[Installation - Windows]] wiki does have less steps but the files are at a fixed, older version
+
+
+## script to generate lib files:
+
+node script (just type node, and pase it in repel)
+
+```javascript
+var dir='c:/msys64/mingw64'
+var printdir='/c/msys64/mingw64'
+var libs="cairo|png|pangocairo|pango|freetype|glib|gobject".split("|");
+var re=new RegExp( "^(lib|)("+libs.join('|')+")[\\d\\b\\-\\.]+dll$" );
+var dlls=require('fs').readdirSync(dir+'/bin').filter(function(a){ return a.match(re)}) 
+var lines=dlls.map(function(file){
+
+ var dllfile=printdir+'/bin/'+file;
+ var libfile=printdir+'/lib/'+file.replace(/dll$/,'lib');
+ var deffile=file.replace(/dll$/,'def');
+
+ return 'gendef '+dllfile+'\r\n'+
+        'dlltool -d '+deffile+' '+libfile+' \r\n'+
+        'rm '+deffile+'\r\n'
+
+}).join('\r\n')
+console.log('\r\n'+lines)
+```
+
+ther result is:
+
+open C:\msys64\mingw64.exe and paste it
+```bash
+gendef /c/msys64/mingw64/bin/libcairo-2.dll
+dlltool -d libcairo-2.def /c/msys64/mingw64/lib/libcairo-2.lib
+rm libcairo-2.def
+
+gendef /c/msys64/mingw64/bin/libfreetype-6.dll
+dlltool -d libfreetype-6.def /c/msys64/mingw64/lib/libfreetype-6.lib
+rm libfreetype-6.def
+
+gendef /c/msys64/mingw64/bin/libglib-2.0-0.dll
+dlltool -d libglib-2.0-0.def /c/msys64/mingw64/lib/libglib-2.0-0.lib
+rm libglib-2.0-0.def
+
+gendef /c/msys64/mingw64/bin/libgobject-2.0-0.dll
+dlltool -d libgobject-2.0-0.def /c/msys64/mingw64/lib/libgobject-2.0-0.lib
+rm libgobject-2.0-0.def
+
+gendef /c/msys64/mingw64/bin/libpango-1.0-0.dll
+dlltool -d libpango-1.0-0.def /c/msys64/mingw64/lib/libpango-1.0-0.lib
+rm libpango-1.0-0.def
+
+gendef /c/msys64/mingw64/bin/libpangocairo-1.0-0.dll
+dlltool -d libpangocairo-1.0-0.def /c/msys64/mingw64/lib/libpangocairo-1.0-0.lib
+rm libpangocairo-1.0-0.def
+
+gendef /c/msys64/mingw64/bin/libpng16-16.dll
+dlltool -d libpng16-16.def /c/msys64/mingw64/lib/libpng16-16.lib
+rm libpng16-16.def
+```
+
