@@ -90,6 +90,7 @@ CanvasRenderingContext2D
 | `transparent`                | 0.0.1
 | `rebeccapurple`              | 1.2.0
 | `#rgba`, `#rrggbbaa` color   | 2.0.0
+| `filter` | No support, [#1063](https://github.com/Automattic/node-canvas/issues/1063)
 
 ### Gradients and patterns
 | Feature                      | Status
@@ -177,7 +178,7 @@ CanvasRenderingContext2D
 | -------                      | ------ 
 | `patternQuality`
 | `textDrawingMode`
-| `filter`
+| `filter` | will be removed/replaced with the standard `filter` property [#1063](https://github.com/Automattic/node-canvas/issues/1063)
 | additional global composite operators |
 | `antialias`
 
