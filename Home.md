@@ -7,6 +7,7 @@ Welcome to the node-canvas wiki!
 * [[Installation - Fedora]]
 * [[Installation - Windows]]
 * [[Installation - Windows (with MSYS2)]]
+* :warning: **CentOS users:** CentOS ships with an ancient version of Cairo that isn't supported by node-canvas 2.x. You either need to upgrade to Cairo >=1.2 or use the prebuilt module (see [[Installation - Prebuilt]]).
 
 ## Cloud
 
