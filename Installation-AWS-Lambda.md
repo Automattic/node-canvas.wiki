@@ -1,0 +1,105 @@
+Lambda doesn't have the required libraries installed by default, but it can load them from either the `./` or `./lib` directories in your packaged function.
+
+Create an EC2 VM from the [the Lambda AMI](https://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html), we'll use this to build canvas and grab compatible libraries. 
+
+Install Node and development tools:
+
+```bash
+sudo yum groupinstall "Development Tools" -y
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.4/install.sh | bash
+
+# Exit SSH session and reopen here to make nvm available
+
+nvm install 6.10
+```
+
+Install node-canvas as you normally would on Linux:
+
+```bash
+sudo yum install cairo-devel libjpeg-turbo-devel giflib-devel pango-devel -y
+npm install canvas@next
+```
+
+Then copy the system libraries from `/usr/lib64/` into a `./lib/` subdirectory for your Lambda function:
+
+```
+mkdir lib
+cp /usr/lib64/{libpng12.so.0,libjpeg.so.62,libpixman-1.so.0,libfreetype.so.6,\
+libcairo.so.2,libpango-1.0.so.0,libpangocairo-1.0.so.0,libpangoft2-1.0.so.0} lib/
+```
+
+At this point you can package up the `node_modules` and `lib` directories and download them to your local machine. The `node_modules/canvas/build/Release/canvas.node` library has been built for the Lambda architecture, so don't overwrite it by rebuilding the canvas package on your local machine.
+
+Then you can add an `index.js` handler to test Canvas with:
+
+```js
+let
+	{createCanvas} = require("canvas");
+
+function hello(event, context, callback) {
+	let
+		canvas = createCanvas(200, 200),
+		ctx = canvas.getContext('2d');
+
+	// Write "Awesome!"
+	ctx.font = '30px Impact';
+	ctx.rotate(0.1);
+	ctx.fillText('Awesome!', 50, 100);
+
+	// Draw line under text
+	let
+		text = ctx.measureText('Awesome!');
+	ctx.strokeStyle = 'rgba(0,0,0,0.5)';
+	ctx.beginPath();
+	ctx.lineTo(50, 102);
+	ctx.lineTo(50 + text.width, 102);
+	ctx.stroke();
+
+	callback(null, '<img src="' + canvas.toDataURL() + '" />');
+}
+
+module.exports = {hello};
+```
+
+You can now zip up this function and manually deploy it to Lambda (just set Node to 6.10 and the handler to `index.hello`), or you can deploy it using [Serverless](https://serverless.com/). For Serverless, add a `serverless.yml` file to the root of your project:
+
+```
+service: canvas-test
+
+provider:
+  name: aws
+  runtime: nodejs6.10
+  stage: dev
+  region: us-east-1
+  memorySize: 128
+  timeout: 10
+
+functions:
+  hello:
+    handler: index.hello
+```
+
+The resulting project structure:
+
+```
+├── index.js
+├── lib
+│   ├── libcairo.so.2
+│   ├── libfreetype.so.6
+│   ├── libjpeg.so.62
+│   ├── libpango-1.0.so.0
+│   ├── libpangocairo-1.0.so.0
+│   ├── libpangoft2-1.0.so.0
+│   ├── libpixman-1.so.0
+│   └── libpng12.so.0
+├── node_modules
+│   ├── canvas
+│           ....
+│   └── nan
+│           ....
+└── serverless.yml
+```
+
+Call `serverless deploy` to deploy it to Lambda, and `serverless invoke --function hello` to run it, and you should get back the HTML for this successful result:
+
+![download](https://user-images.githubusercontent.com/1921411/36058675-c8f79756-0e8b-11e8-8b85-ea7ac4e3d150.png)
