@@ -37,6 +37,7 @@ If you are struggling with this, go into your heroku app settings, scroll down t
 
 At the time of this writing (11/9/13), this is the most up-to-date method and is the only one known to support node-canvas-1.1.2.
 
+Note: Stack `heroku-16` is not supported. Use `cedar-14`.
 
 ## Using a fork of node-canvas
 
