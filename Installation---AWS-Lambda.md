@@ -6,11 +6,14 @@ Install Node and development tools:
 
 ```bash
 sudo yum groupinstall "Development Tools" -y
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.4/install.sh | bash
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
 
 # Exit SSH session and reopen here to make nvm available
 
+# Node 6.10:
 nvm install 6.10
+# Or Node 8.10:
+nvm install 8.10
 ```
 
 Install node-canvas as you normally would on Linux:
