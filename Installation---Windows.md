@@ -7,6 +7,7 @@ Building the node-canvas module requires:
 3. For optional JPEG support (node-canvas 2.0 and later): libjpeg-turbo
 
 ## Install with Chocolatey
+**Be aware that according to [know](https://github.com/Automattic/node-canvas/issues/843) Chocolatey issues it is better to use instructions for [manual install](https://github.com/Automattic/node-canvas/wiki/Installation---Windows/_edit#install-manually), provided below**
 
 All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
 
