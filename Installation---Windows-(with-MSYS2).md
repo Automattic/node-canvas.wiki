@@ -1,3 +1,7 @@
+## Why?
+
+MSYS is currently the recommended way to get Pango and the whole GTK stack, so you probably won't get more up-to-date libraries any other way. It is possible but difficult to compile Cairo on Windows, and the [[Installation - Windows]] wiki does have less steps but the files are at a fixed, older version
+
 ## Part 1 - prepare node-gyp
 Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
   
@@ -16,7 +20,7 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
 3. Now you just need to generate .lib files for the DLLs you need to link to. To do that:
 
-[full script here](#script-to-generate-lib-files)
+([Full script below](#script-to-generate-lib-files))
 
  ```
  /mingw64_shell.bat # gives you a MinGW64 shell
@@ -38,16 +42,9 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
 By hand-editing the `binding.gyp` you can get all of the features of node-canvas - full Pango, FreeType and JPEG support even with libjpeg-turbo for super fast compression. You just have to generate the `.lib` files as shown above and edit the GYP file's paths, also don't forget to set the `with_<lib>` to true at the very top.
 
-## Benefits
+## Full script to generate lib files:
 
-MSYS is currently the recommended way to get Pango and the whole GTK stack, so you probably won't get more up-to-date libraries any other way. It is possible but difficult to compile Cairo on Windows, and the [[Installation - Windows]] wiki does have less steps but the files are at a fixed, older version
-
-
-## script to generate lib files:
-
-node script (just type node, and paste it in repel)
-
-
+Node script (just type node, and paste it in REPL):
 
 ```javascript
 
@@ -155,4 +152,3 @@ rm librsvg-2-2.def
 
 
 ```
-
