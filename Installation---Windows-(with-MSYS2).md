@@ -20,8 +20,6 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
 3. Now you just need to generate .lib files for the DLLs you need to link to. To do that:
 
-([Full script below](#script-to-generate-lib-files))
-
  ```
  /mingw64_shell.bat # gives you a MinGW64 shell
 
@@ -33,6 +31,8 @@ Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
 
  rm libcairo-2.def libpng16-16.def
  ```
+
+([Full script below](#script-to-generate-lib-files))
 
 4. Inside `binding.gyp` from node-canvas's root, the paths to the lib files are hard-coded on the Windows platform. You will have to edit it. Change `GTK_ROOT` to be `C:/msys64/mingw64`, and change `png.lib` to be `libpng16-16.lib` and `cairo.lib` to `libcairo-2.lib` and then run `node-gyp rebuild`. 
 
