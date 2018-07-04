@@ -1,6 +1,6 @@
-**Canvas 2.x works out-of-the-box on the heroku-16 stack.**
+**Canvas 2.0 and 1.6 works out-of-the-box on the heroku-16 stack thanks to prebuilds.**
 
-The info below pertains to canvas 1.x.
+The info below pertains to older versions that don't have a prebuild available, or attempting to build canvas from source.
 
 ---
 
