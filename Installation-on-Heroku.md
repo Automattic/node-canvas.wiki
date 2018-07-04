@@ -1,3 +1,9 @@
+**Canvas 2.x works out-of-the-box on the heroku-16 stack.**
+
+The info below pertains to canvas 1.x.
+
+---
+
 For the general set-up of a node.js app on Heroku's platform, see [Heroku's Devcenter article on getting started](https://devcenter.heroku.com/articles/nodejs).
 
 Unfortunately, `node-canvas` doesn't work out of the box on Heroku because it needs the Cairo graphics library to be present in order to build. Cairo isn't installed on Heroku dynos by default.
