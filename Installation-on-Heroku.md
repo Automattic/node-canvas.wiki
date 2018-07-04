@@ -38,22 +38,3 @@ If you are struggling with this, go into your heroku app settings, scroll down t
 At the time of this writing (11/9/13), this is the most up-to-date method and is the only one known to support node-canvas-1.1.2.
 
 Note: Stack `heroku-16` is not supported. Use `cedar-14`.
-
-## Using a fork of node-canvas
-
-Github user @elspoono has [a fork of node-canvas that has been adapted for Heroku](https://github.com/elspoono/node-canvas-heroku).
-
-It is slightly out of date at the time of writing but it works well enough (with node-canvas <= 1.1.1). You need to reference this from your `package.json` file using the git URL because it's not published to npm. If you're developing locally you'll want to install the official version of canvas first. You can have the best of both worlds by putting the equivalent version of the original canvas lib in your `devDependencies`, which Heroku won't install:
-
-```json
-  "dependencies": {
-    "canvas": "git://github.com/elspoono/node-canvas-heroku.git"
-  },
-  "devDependencies": {
-    "canvas": "~0.8.1"
-  }
-```
-
-## Possible issues
-
-If something doesn't work, file an issue with the respective projects: [mojodna/heroku-buildpack-cairo](https://github.com/mojodna/heroku-buildpack-cairo) or [elspoono/node-canvas-heroku](https://github.com/elspoono/node-canvas-heroku/issues).
