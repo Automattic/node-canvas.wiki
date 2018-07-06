@@ -1,8 +1,8 @@
-Installing node-canvas on Fedora 18 (and other rpm-based distributions):
+Installing node-canvas on Fedora 18 (and other RPM-based distributions):
 
 ## Installing dependencies
 
-    $ su -c 'yum install cairo cairo-devel libjpeg-turbo-devel pango pango-devel giflib-devel'
+    $ sudo yum install cairo-devel libjpeg-turbo-devel pango-devel giflib-devel
 
 in centos some font will not be installed by default, so need install it yourself
 
