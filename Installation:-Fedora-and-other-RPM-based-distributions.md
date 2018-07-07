@@ -5,7 +5,7 @@ Applies to:
 * Amazon Linux (2015.03 and later)
 * and other RPM-based distributions
 
-:warning: **CentOS Users**: CentOS ships with an ancient version of Cairo that isn't supported by node-canvas 2.x. When you attempt to install, you will see warnings about `CAIRO_FORMAT_RGB16_565` and/or `CAIRO_FORMAT_INVALID`. You either need to upgrade to Cairo >=1.2 or use the prebuilt module (see [Installation - Prebuilt](https://github.com/Automattic/node-canvas/wiki/Installation---Prebuilt))
+:warning: **CentOS Users**: CentOS has a very long support cycle (that is, you may be using a very old OS). CentOS 6 officially distributes a version of Cairo that is too old to build node-canvas 2.x. It also distributes GCC 4.4.7, which doesn't support C++11 as needed to build add-ons for Node.js 8.x. When you attempt to install, you will see warnings about `CAIRO_FORMAT_RGB16_565` and/or `CAIRO_FORMAT_INVALID` or the compiler not supporting C++11. You either need to upgrade your OS, upgrade Cairo or use the prebuilt module (see [Installation - Prebuilt](https://github.com/Automattic/node-canvas/wiki/Installation---Prebuilt))
 
 ## Installing dependencies
 
