@@ -1,14 +1,15 @@
-Installation guides:
+## Installation guides
+
+Note that Canvas 2.0 and 1.6 now work out-of-the-box thanks to prebuilds. You generally do not need to follow these instructions anymore.
 
 * [[Mac OS X|Installation: Mac OS X]]
-* [[Installation - Ubuntu and other Debian based systems]]
-* [[Installation - Fedora (and other RPM based distributions)]] including CentOS
-* [[Installation - Windows]]
-* [[Installation - Windows (with MSYS2)]]
-* [[Installation - Amazon-Linux-AMI-(EC2)]]
-* [[Installation - AWS Lambda]]
-* [[Installation - Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
-* [[Installation on Heroku]]
+* [[Ubuntu and other Debian-based systems|Installation: Ubuntu and other Debian based systems]]
+* [[Fedora, CentOS, Amazon Linux and other RPM-based distributions|Installation:-Fedora-and-other-RPM-based-distributions]]
+* [[Windows|Installation: Windows]]
+* [[Windows using MSYS2|Installation:-Windows-(using-MSYS2)]]
+* [[AWS Lambda|Installation: AWS Lambda]]
+* [[Solaris, Illumos, SmartOS|Installation:-Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
+* [[Heroku|Installation:-Heroku]]
 
 ## Prebuilt NPM module
 
