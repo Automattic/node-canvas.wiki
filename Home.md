@@ -13,7 +13,7 @@ Note that Canvas 2.0 and 1.6 now work out-of-the-box thanks to prebuilds. You ge
 
 ## Prebuilt NPM module
 
-* [[Installation - Prebuilt]]
+* [[Installation: Prebuilt]]
 
 ## API Support Status
 
