@@ -1,4 +1,4 @@
-Installing node-canvas on Ubuntu (and other Debian-based distributions, even raspbian) is easy!
+Applies to Ubuntu, raspbian and other Debian-based distributions.
 
 ## Installing dependencies
 
