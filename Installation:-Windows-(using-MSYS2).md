@@ -1,9 +1,9 @@
 ## Why?
 
-MSYS is currently the recommended way to get Pango and the whole GTK stack, so you probably won't get more up-to-date libraries any other way. It is possible but difficult to compile Cairo on Windows, and the [[Installation - Windows]] wiki does have less steps but the files are at a fixed, older version
+MSYS is currently the recommended way to get Pango and the whole GTK stack, so you probably won't get more up-to-date libraries any other way. It is possible but difficult to compile Cairo on Windows, and the [[Installation: Windows]] wiki does have less steps but the files are at a fixed, older version
 
 ## Part 1 - prepare node-gyp
-Follow the instructions here - [[Installation - Windows#1-installing-node-gyp]]
+Follow the instructions here - [[Installation: Windows#1-installing-node-gyp]]
   
 ## Part 2 - install MSYS2 and required packages
 
