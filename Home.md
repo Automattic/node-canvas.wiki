@@ -1,6 +1,6 @@
 Installation guides:
 
-* [[Installation - OSX]]
+* [[Mac OS X|Installation: Mac OS X]]
 * [[Installation - Ubuntu and other Debian based systems]]
 * [[Installation - Fedora (and other RPM based distributions)]] including CentOS
 * [[Installation - Windows]]
