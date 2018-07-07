@@ -1,3 +1,9 @@
+**Canvas 2.0 and 1.6 works out-of-the-box on AWS Lambda thanks to prebuilds.**
+
+The below instructions can be used for older versions or custom builds.
+
+---
+
 Lambda doesn't have the required libraries installed by default, but it can load them from either the `./` or `./lib` directories in your packaged function.
 
 Create an EC2 VM from the [the Lambda AMI](https://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html), we'll use this to build canvas and grab compatible libraries. 
