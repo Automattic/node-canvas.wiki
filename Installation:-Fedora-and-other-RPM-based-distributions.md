@@ -1,4 +1,9 @@
-Applies to Fedora 18, CentOS 6, CentOS 7 and other RPM-based distributions
+Applies to:
+* Fedora 18
+* CentOS 6
+* CentOS 7
+* Amazon Linux (2015.03 and later)
+* and other RPM-based distributions
 
 :warning: **CentOS Users**: CentOS ships with an ancient version of Cairo that isn't supported by node-canvas 2.x. When you attempt to install, you will see warnings about `CAIRO_FORMAT_RGB16_565` and/or `CAIRO_FORMAT_INVALID`. You either need to upgrade to Cairo >=1.2 or use the prebuilt module (see [Installation - Prebuilt](https://github.com/Automattic/node-canvas/wiki/Installation---Prebuilt))
 
