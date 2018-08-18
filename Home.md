@@ -10,6 +10,7 @@ Note that Canvas 2.0 and 1.6 now work out-of-the-box thanks to prebuilds. You ge
 * [[AWS Lambda|Installation: AWS Lambda]]
 * [[Solaris, Illumos, SmartOS|Installation:-Solaris,-Illumos,-SmartOS]] (e.g. Joyent)
 * [[Heroku|Installation:-Heroku]]
+* [[Solus|Installation: Solus]]
 
 ## Prebuilt NPM module
 
