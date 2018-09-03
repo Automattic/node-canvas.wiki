@@ -1,4 +1,4 @@
-**Canvas 2.0 and 1.6 works out-of-the-box on AWS Lambda thanks to prebuilds.**
+**Canvas 2.0 and 1.6 works out-of-the-box on AWS Lambda thanks to prebuilds. However, you must build your Lambda ZIP file on Linux so that the correct prebuilt binary is included.** See https://github.com/Automattic/node-canvas/issues/1231 for more info.
 
 The below instructions can be used for older versions or custom builds.
 
