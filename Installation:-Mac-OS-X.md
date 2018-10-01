@@ -67,13 +67,11 @@ or from source:
 
 ## Having trouble with GIF or JPEGs?
 
-If you're seeing either:
+If you're seeing either one of these errors:
 
     Error: error while reading from input stream
-
-or
-
     Error: Image given has not completed loaded
+    Error: node-canvas was built without GIF support
 
 on OS X then you're probably missing giflib and/or libjpeg. Install it with homebrew via:
     
