@@ -6,15 +6,6 @@ Building the node-canvas module requires:
 2. GTK 2
 3. For optional JPEG support (node-canvas 2.0 and later): libjpeg-turbo
 
-## Install with Chocolatey
-**Be aware that according to [known](https://github.com/Automattic/node-canvas/issues/843) Chocolatey issues it is better to use instructions for [manual install](#install-manually), provided below**
-
-All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
-
-1. `choco install -y python2 gtk-runtime microsoft-build-tools libjpeg-turbo` (may require sudo/Administrator and [reboot](https://chocolatey.org/packages/microsoft-build-tools)).
-2. You will need the [cairo](http://cairographics.org) library which is bundled in GTK. Download the GTK 2 bundle for [Win32](http://ftp.gnome.org/pub/GNOME/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) or [Win64](http://ftp.gnome.org/pub/GNOME/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip). Unzip the contents in `C:\GTK`.
-3. Run `npm install canvas` or `yarn add canvas` with command line from your project folder.
-
 ## Install Manually
 
 ### 1. Installing node-gyp
@@ -43,3 +34,14 @@ Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/pr
 ### 4. Installing node-canvas
 
 After all dependencies are setup, `npm install canvas` or `yarn add canvas`.
+
+
+## Install with Chocolatey
+
+**Be aware that according to [known](https://github.com/Automattic/node-canvas/issues/843) Chocolatey issues it is better to use instructions for [manual install](#install-manually), provided below**
+
+All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
+
+1. `choco install -y python2 gtk-runtime microsoft-build-tools libjpeg-turbo` (may require sudo/Administrator and [reboot](https://chocolatey.org/packages/microsoft-build-tools)).
+2. You will need the [cairo](http://cairographics.org) library which is bundled in GTK. Download the GTK 2 bundle for [Win32](http://ftp.gnome.org/pub/GNOME/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) or [Win64](http://ftp.gnome.org/pub/GNOME/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip). Unzip the contents in `C:\GTK`.
+3. Run `npm install canvas` or `yarn add canvas` with command line from your project folder.
