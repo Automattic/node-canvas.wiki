@@ -38,7 +38,7 @@ After all dependencies are setup, `npm install canvas` or `yarn add canvas`.
 
 ## Install with Chocolatey
 
-**Be aware that according to [known](https://github.com/Automattic/node-canvas/issues/843) Chocolatey issues it is better to use instructions for [manual install](#install-manually), provided below**
+⚠️ **Be aware that according to [known](https://github.com/Automattic/node-canvas/issues/843) Chocolatey issues it is better to use instructions for [manual install](#install-manually), provided above. If you figure out a way to fix the chocolatey instructions, feel free to edit this wiki.**
 
 All the dependencies can be installed with [Chocolatey](https://chocolatey.org), the package manager for Windows.
 
