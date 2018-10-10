@@ -1,1 +1,1 @@
-gdfgdfggdfgdfdgdfgfdgdfgfg
+https://github.com/Automattic/node-canvas/wiki/Installation%3A-Windows
