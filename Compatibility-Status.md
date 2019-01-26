@@ -27,7 +27,7 @@ Canvas
 | `new Canvas(Backend)`        | 2.0.0
 | `pngStream()`                | 0.0.2, returns a true `Stream` in 0.5.2
 | `jpegStream()`               | 0.9.0 (2.0.0 on Windows)
-| `pdfStream()`                | 1.5.0 **TODO this is undocumented**
+| `pdfStream()`                | 1.5.0
 | `toBuffer()`                 | 0.0.1
 | `toBuffer('raw')`            | 1.6.0
 | `toBuffer(callback)` (async) | 0.0.3
