@@ -178,7 +178,8 @@ CanvasRenderingContext2D
 | -------                      | ------ 
 | `patternQuality`
 | `textDrawingMode`
-| `filter` | will be removed/replaced with the standard `filter` property [#1063](https://github.com/Automattic/node-canvas/issues/1063)
+| `filter` | renamed to `quality` in 2.0.0; will be replaced with the standard `filter` property [#1063](https://github.com/Automattic/node-canvas/issues/1063)
+| `quality` | 2.0.0
 | additional global composite operators |
 | `antialias`
 
