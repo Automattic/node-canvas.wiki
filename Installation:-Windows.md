@@ -4,7 +4,7 @@ Building the node-canvas module requires:
 
 1. A global installation of node-gyp.
 2. GTK 2
-3. For optional JPEG support (node-canvas 2.0 and later): libjpeg-turbo
+3. JPEG support (node-canvas 2.0 and later): libjpeg-turbo
 
 ## Install Manually
 
@@ -22,7 +22,7 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 - Download GTK 2, _**not GTK 3**_, which is missing the required libpng. If you get linker errors you've most likely picked the wrong bundle.
 - If you use a different location than `C:\GTK`, add a `GTK_Root` argument to `npm install` or `node-gyp rebuild`. For example: `node-gyp rebuild --GTK_Root=C:\somewhere\GTK`.
 
-### 3. Installing libjpeg-turbo (optional, for JPEG support; node-canvas 2.0 and later)
+### 3. Installing libjpeg-turbo (JPEG support; node-canvas 2.0 and later)
 
 Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/files/) (currently `libjpeg-turbo-1.5.1-vc.exe` or `libjpeg-turbo-1.5.1-vc64.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
 
