@@ -1,4 +1,4 @@
-There are several methods to install cairo on OSX, including MacPors, Homebrew, and building all dependencies from source.
+There are several methods to install cairo on OSX, including MacPorts, Homebrew, and building all dependencies from source.
 
 # Homebrew
 
