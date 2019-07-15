@@ -7,3 +7,5 @@
 * [Game of Bombs](https://gameofbombs.com) - [Skin constructor](https://gameofbombs.com/ctor/index.html) allows players to buy specific skin for their character. node-canvas used to make thumbnails for the shop and access spritesheet through REST interface.
 
 * [Meming Bot](https://memingbot.ml) - [Telegram](https://telegram.org) inline [bot](https://telegram.me/memingbot), which allows user to make memes (put text over meme template). node-canvas makes it work blazingly fast.
+
+* [Yamamura](https://yamamura-bot.tk) - [Discord](https://discordapp.com) bot, featuring image commands. node-canvas makes it work blazingly fast and higher quality than most image parsers.
