@@ -24,7 +24,7 @@ You will need the [cairo](http://cairographics.org) library which is bundled in 
 
 ### 3. Installing libjpeg-turbo (optional, for JPEG support; node-canvas 2.0 and later)
 
-Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/files/) (currently `libjpeg-turbo-1.5.1-vc.exe` or `libjpeg-turbo-1.5.1-vc64.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
+Download the latest [libjpeg-turbo SDK for Visual C++](http://sourceforge.net/projects/libjpeg-turbo/files/) (currently `libjpeg-turbo-2.0.0-vc.exe` or `libjpeg-turbo-2.0.0-vc64.exe`) and install to its default location (`C:\libjpeg-turbo` if 32bit or `C:\libjpeg-turbo64` if 64bit).
 
 *Notes:*
 
