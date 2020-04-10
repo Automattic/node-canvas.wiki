@@ -9,3 +9,6 @@
 * [Meming Bot](https://memingbot.ml) - [Telegram](https://telegram.org) inline [bot](https://telegram.me/memingbot), which allows user to make memes (put text over meme template). node-canvas makes it work blazingly fast.
 
 * [Yamamura](https://yamamura-bot.tk) - [Discord](https://discordapp.com) bot, featuring image commands. node-canvas makes it work blazingly fast and higher quality than most image parsers.
+
+* [YCharts](https://ycharts.com) - Financial Research Platform. node-canvas allows us to use isomorphic javascript to display interactive charts that render the same on the backend when generating images of 
+ interactive charts.
