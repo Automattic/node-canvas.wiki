@@ -3,6 +3,7 @@ Canvas
 | Feature                      | Status
 | -------                      | ------ 
 | `toBlob()`                   | No support, see `toBuffer()`
+| `width`, `height`            | 0.0.1
 
 ### `getContext()`
 | Feature                      | Status
